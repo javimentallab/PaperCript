@@ -1,18 +1,27 @@
 package com.javimetallab.papercript.ui
 
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.PickVisualMediaRequest
+import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.Image
+import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.HorizontalDivider
+import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
@@ -23,12 +32,16 @@ import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.hapticfeedback.HapticFeedbackType
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalHapticFeedback
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import com.javimetallab.papercript.R
 import com.javimetallab.papercript.autofill.DecryptedForFill
 import com.javimetallab.papercript.crypto.SecretCodec
+import com.javimetallab.papercript.qr.QrCodec
+import com.javimetallab.papercript.qr.QrImage
+import com.javimetallab.papercript.qr.QrImageFiles
 import com.javimetallab.papercript.security.SecureClipboard
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
@@ -65,6 +78,19 @@ fun DecryptScreen(
     val scope = rememberCoroutineScope()
 
     val qrNotice = stringResource(R.string.read_from_qr)
+    val imageNotice = stringResource(R.string.read_from_image)
+    val imageNoQr = stringResource(R.string.image_no_qr)
+    val imageNotOurs = stringResource(R.string.qr_not_ours)
+    val imageOpenFailed = stringResource(R.string.image_open_failed)
+    val noLabel = stringResource(R.string.no_label)
+    val context = LocalContext.current
+
+    // Reading a QR from an image (one received by chat, a screenshot...).
+    var readingImage by remember { mutableStateOf(false) }
+    var imageError by remember { mutableStateOf<String?>(null) }
+    // Several cards in one image: the user picks, as with the camera, rather
+    // than the app taking whichever it found first.
+    var imageChoices by remember { mutableStateOf<List<QrCodec.Parsed>>(emptyList()) }
 
     // Same reason as on the encrypt screen: the result appears below the visible
     // edge and it looks as if nothing happened.
@@ -77,15 +103,78 @@ fun DecryptScreen(
         }
     }
 
+    fun useCard(qrLabel: String, qrCode: String, notice: String) {
+        code = qrCode
+        cursor = 0
+        scannedLabel = qrLabel
+        scanNotice = notice
+        password = null
+        failure = null
+        imageError = null
+    }
+
+    // The system photo picker: no storage permission, and the app sees only
+    // the image the user picks. Below Android 13 without the backported picker,
+    // it falls back to the document picker, still without a permission.
+    val pickImage = rememberLauncherForActivityResult(
+        ActivityResultContracts.PickVisualMedia()
+    ) { uri ->
+        if (uri == null) return@rememberLauncherForActivityResult
+        scope.launch {
+            readingImage = true
+            imageError = null
+            try {
+                val texts = QrImageFiles.readQrTexts(context, uri)
+                val cards = QrImage.cards(texts)
+                when {
+                    cards.size == 1 -> useCard(cards[0].label, cards[0].code, imageNotice)
+                    cards.size > 1 -> imageChoices = cards
+                    texts.isNotEmpty() -> imageError = imageNotOurs
+                    else -> imageError = imageNoQr
+                }
+            } catch (_: Exception) {
+                // Not an image, a format the system cannot decode, or a file
+                // that went away. OutOfMemoryError is not caught: images are
+                // already scaled down to a size that fits.
+                imageError = imageOpenFailed
+            } finally {
+                readingImage = false
+            }
+        }
+    }
+
+    if (imageChoices.isNotEmpty()) {
+        AlertDialog(
+            onDismissRequest = { imageChoices = emptyList() },
+            title = { Text(stringResource(R.string.image_pick_card)) },
+            text = {
+                Column(Modifier.verticalScroll(rememberScrollState())) {
+                    imageChoices.forEach { card ->
+                        TextButton(
+                            onClick = {
+                                useCard(card.label, card.code, imageNotice)
+                                imageChoices = emptyList()
+                            },
+                            modifier = Modifier.fillMaxWidth()
+                        ) {
+                            Text(card.label.ifEmpty { noLabel })
+                        }
+                    }
+                }
+            },
+            confirmButton = {},
+            dismissButton = {
+                TextButton(onClick = { imageChoices = emptyList() }) {
+                    Text(stringResource(R.string.cancel))
+                }
+            }
+        )
+    }
+
     if (scanningQr) {
         QrScanScreen(
             onResult = { qrLabel, qrCode ->
-                code = qrCode
-                cursor = 0
-                scannedLabel = qrLabel
-                scanNotice = qrNotice
-                password = null
-                failure = null
+                useCard(qrLabel, qrCode, qrNotice)
                 scanningQr = false
             },
             onCancel = { scanningQr = false },
@@ -119,6 +208,31 @@ fun DecryptScreen(
                 if (hasCameraPermission) stringResource(R.string.scan_qr_button)
                 else stringResource(R.string.grant_camera)
             )
+        }
+
+        // For a card QR that arrives as an image, e.g. sent by chat.
+        OutlinedButton(
+            onClick = {
+                pickImage.launch(
+                    PickVisualMediaRequest(ActivityResultContracts.PickVisualMedia.ImageOnly)
+                )
+            },
+            enabled = !readingImage,
+            modifier = Modifier.fillMaxWidth()
+        ) {
+            if (readingImage) {
+                CircularProgressIndicator(
+                    modifier = Modifier.padding(end = 12.dp).size(18.dp),
+                    strokeWidth = 2.dp
+                )
+            } else {
+                Icon(Icons.Filled.Image, contentDescription = null)
+            }
+            Text(stringResource(R.string.read_qr_image), Modifier.padding(start = 8.dp))
+        }
+
+        imageError?.let {
+            Text(it, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.error)
         }
 
         scanNotice?.let {

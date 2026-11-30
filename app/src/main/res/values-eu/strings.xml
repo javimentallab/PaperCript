@@ -115,4 +115,15 @@
     <string name="copy_plain">Kopiatu testu argian</string>
     <string name="autofill_fill_card">Bete: %1$s</string>
     <string name="autofill_fill_decrypted">Bete deszifratutako pasahitza</string>
+
+    <!-- QR as an image -->
+    <string name="share_qr">Partekatu QRa irudi gisa</string>
+    <string name="share_qr_title">Partekatu txartelaren QRa</string>
+    <string name="share_qr_note">Irudiak inprimatutako txartelak duen gauza bera dauka: etiketa eta kode zifratua, inoiz ez pasahitza. Pasahitz nagusirik gabe ez du ezertarako balio.</string>
+    <string name="share_qr_failed">Ezin izan da irudia sortu: %1$s</string>
+    <string name="read_qr_image">Irakurri QRa irudi batetik</string>
+    <string name="read_from_image">Iruditik irakurrita. Pasahitz nagusia baino ez da falta.</string>
+    <string name="image_no_qr">Irudi horretan ez dago QRrik.</string>
+    <string name="image_open_failed">Ezin izan da irudi hori ireki.</string>
+    <string name="image_pick_card">Irudiak hainbat txartel ditu. Zein?</string>
 </resources>

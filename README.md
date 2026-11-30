@@ -53,6 +53,11 @@ you use now.
 **Copy in plain text** → next to *Copy*, for when you want the password elsewhere: clipboard
 sync with a computer, a messaging app. *Copy* marks it as sensitive, which some of those skip.
 
+**QR as an image** → *Share QR as image*, under a freshly encrypted code or on the icon of each
+card on the sheet, opens Android's share sheet with a PNG of the QR (the same as the printed card:
+label and encrypted code, never the password). Whoever receives it opens it with *Decrypt* →
+*Read QR from an image*, which uses the system photo picker and asks for no permission.
+
 > ⚠️ The pending card list only lives in memory while the app is open. Print before closing.
 
 > ⚠️ The master password has no recovery. Forget it and every printed card turns into

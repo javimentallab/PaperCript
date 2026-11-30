@@ -96,4 +96,15 @@
     <string name="copy_plain">Kopiuj jawnym tekstem</string>
     <string name="autofill_fill_card">Wypełnij: %1$s</string>
     <string name="autofill_fill_decrypted">Wypełnij odszyfrowanym hasłem</string>
+
+    <!-- QR as an image -->
+    <string name="share_qr">Udostępnij kod QR jako obraz</string>
+    <string name="share_qr_title">Udostępnij kod QR karty</string>
+    <string name="share_qr_note">Obraz zawiera to samo co wydrukowana karta: etykietę i zaszyfrowany kod, nigdy hasła. Bez hasła głównego jest bezwartościowy.</string>
+    <string name="share_qr_failed">Nie udało się utworzyć obrazu: %1$s</string>
+    <string name="read_qr_image">Odczytaj kod QR z obrazu</string>
+    <string name="read_from_image">Odczytano z obrazu. Brakuje tylko hasła głównego.</string>
+    <string name="image_no_qr">Na tym obrazie nie ma kodu QR.</string>
+    <string name="image_open_failed">Nie udało się otworzyć tego obrazu.</string>
+    <string name="image_pick_card">Na obrazie jest kilka kart. Którą wybrać?</string>
 </resources>

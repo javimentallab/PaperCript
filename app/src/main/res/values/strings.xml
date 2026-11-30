@@ -125,4 +125,15 @@
     <string name="copy_plain">Copy in plain text</string>
     <string name="autofill_fill_card">Fill “%1$s”</string>
     <string name="autofill_fill_decrypted">Fill the decrypted password</string>
+
+    <!-- QR as an image -->
+    <string name="share_qr">Share QR as image</string>
+    <string name="share_qr_title">Share the card QR</string>
+    <string name="share_qr_note">The image carries the same as the printed card: the label and the encrypted code, never the password. Without the master password it is worthless.</string>
+    <string name="share_qr_failed">Could not create the image: %1$s</string>
+    <string name="read_qr_image">Read QR from an image</string>
+    <string name="read_from_image">Read from the image. Only the master password is missing.</string>
+    <string name="image_no_qr">No QR found in that image.</string>
+    <string name="image_open_failed">Could not open that image.</string>
+    <string name="image_pick_card">This image holds several cards. Which one?</string>
 </resources>

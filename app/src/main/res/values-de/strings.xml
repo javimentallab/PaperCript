@@ -117,4 +117,15 @@
     <string name="copy_plain">Im Klartext kopieren</string>
     <string name="autofill_fill_card">„%1$s“ ausfüllen</string>
     <string name="autofill_fill_decrypted">Entschlüsseltes Passwort ausfüllen</string>
+
+    <!-- QR as an image -->
+    <string name="share_qr">QR-Code als Bild teilen</string>
+    <string name="share_qr_title">QR-Code der Karte teilen</string>
+    <string name="share_qr_note">Das Bild enthält dasselbe wie die gedruckte Karte: die Bezeichnung und den verschlüsselten Code, nie das Passwort. Ohne das Hauptpasswort ist es wertlos.</string>
+    <string name="share_qr_failed">Bild konnte nicht erstellt werden: %1$s</string>
+    <string name="read_qr_image">QR-Code aus einem Bild lesen</string>
+    <string name="read_from_image">Aus dem Bild gelesen. Es fehlt nur das Hauptpasswort.</string>
+    <string name="image_no_qr">In diesem Bild ist kein QR-Code.</string>
+    <string name="image_open_failed">Dieses Bild konnte nicht geöffnet werden.</string>
+    <string name="image_pick_card">Das Bild enthält mehrere Karten. Welche?</string>
 </resources>

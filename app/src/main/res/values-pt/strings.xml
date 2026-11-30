@@ -115,4 +115,15 @@
     <string name="copy_plain">Copiar em claro</string>
     <string name="autofill_fill_card">Preencher «%1$s»</string>
     <string name="autofill_fill_decrypted">Preencher a palavra-passe decifrada</string>
+
+    <!-- QR as an image -->
+    <string name="share_qr">Partilhar o QR como imagem</string>
+    <string name="share_qr_title">Partilhar o QR do cartão</string>
+    <string name="share_qr_note">A imagem leva o mesmo que o cartão impresso: a etiqueta e o código cifrado, nunca a palavra-passe. Sem a palavra-passe mestra não vale nada.</string>
+    <string name="share_qr_failed">Não foi possível criar a imagem: %1$s</string>
+    <string name="read_qr_image">Ler o QR de uma imagem</string>
+    <string name="read_from_image">Lido da imagem. Falta apenas a palavra-passe mestra.</string>
+    <string name="image_no_qr">Não há nenhum QR nessa imagem.</string>
+    <string name="image_open_failed">Não foi possível abrir essa imagem.</string>
+    <string name="image_pick_card">A imagem tem vários cartões. Qual?</string>
 </resources>

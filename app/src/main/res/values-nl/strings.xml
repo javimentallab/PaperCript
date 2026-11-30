@@ -90,4 +90,15 @@
     <string name="copy_plain">Leesbaar kopiëren</string>
     <string name="autofill_fill_card">‘%1$s’ invullen</string>
     <string name="autofill_fill_decrypted">Ontsleuteld wachtwoord invullen</string>
+
+    <!-- QR as an image -->
+    <string name="share_qr">QR delen als afbeelding</string>
+    <string name="share_qr_title">QR van de kaart delen</string>
+    <string name="share_qr_note">De afbeelding bevat hetzelfde als de afgedrukte kaart: het label en de versleutelde code, nooit het wachtwoord. Zonder het hoofdwachtwoord is ze waardeloos.</string>
+    <string name="share_qr_failed">Kon de afbeelding niet maken: %1$s</string>
+    <string name="read_qr_image">QR uit een afbeelding lezen</string>
+    <string name="read_from_image">Gelezen uit de afbeelding. Alleen het hoofdwachtwoord ontbreekt.</string>
+    <string name="image_no_qr">Geen QR gevonden in die afbeelding.</string>
+    <string name="image_open_failed">Kon die afbeelding niet openen.</string>
+    <string name="image_pick_card">Deze afbeelding bevat meerdere kaarten. Welke?</string>
 </resources>

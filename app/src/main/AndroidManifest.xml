@@ -61,5 +61,19 @@
                 android:name="android.autofill"
                 android:resource="@xml/autofill_service" />
         </service>
+
+        <!--
+            Lends the exported card QR (a PNG in the cache) to the app the user
+            shares it with. Not exported: access goes only by per-URI grants.
+        -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.qrshare"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/qr_share_paths" />
+        </provider>
     </application>
 </manifest>

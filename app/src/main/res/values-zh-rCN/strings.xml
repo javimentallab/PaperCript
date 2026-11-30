@@ -102,4 +102,15 @@
     <string name="copy_plain">以明文复制</string>
     <string name="autofill_fill_card">填充“%1$s”</string>
     <string name="autofill_fill_decrypted">填充已解密的密码</string>
+
+    <!-- QR as an image -->
+    <string name="share_qr">以图片分享二维码</string>
+    <string name="share_qr_title">分享卡片二维码</string>
+    <string name="share_qr_note">图片内容与打印的卡片相同:标签和加密代码,绝不包含密码。没有主密码,它毫无用处。</string>
+    <string name="share_qr_failed">无法创建图片:%1$s</string>
+    <string name="read_qr_image">从图片读取二维码</string>
+    <string name="read_from_image">已从图片读取。只差主密码。</string>
+    <string name="image_no_qr">该图片中没有二维码。</string>
+    <string name="image_open_failed">无法打开该图片。</string>
+    <string name="image_pick_card">图片中有多张卡片。选哪一张?</string>
 </resources>

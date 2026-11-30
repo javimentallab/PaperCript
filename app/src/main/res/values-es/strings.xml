@@ -124,4 +124,15 @@
     <string name="copy_plain">Copiar en claro</string>
     <string name="autofill_fill_card">Rellenar «%1$s»</string>
     <string name="autofill_fill_decrypted">Rellenar la contraseña descifrada</string>
+
+    <!-- QR as an image -->
+    <string name="share_qr">Compartir el QR como imagen</string>
+    <string name="share_qr_title">Compartir el QR de la tarjeta</string>
+    <string name="share_qr_note">La imagen lleva lo mismo que la tarjeta impresa: la etiqueta y el código cifrado, nunca la contraseña. Sin la clave maestra no vale nada.</string>
+    <string name="share_qr_failed">No se ha podido crear la imagen: %1$s</string>
+    <string name="read_qr_image">Leer el QR de una imagen</string>
+    <string name="read_from_image">Leído de la imagen. Solo falta la clave maestra.</string>
+    <string name="image_no_qr">No hay ningún QR en esa imagen.</string>
+    <string name="image_open_failed">No se ha podido abrir esa imagen.</string>
+    <string name="image_pick_card">Hay varias tarjetas en la imagen. ¿Cuál?</string>
 </resources>

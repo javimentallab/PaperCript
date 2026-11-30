@@ -22,6 +22,7 @@ import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Close
 import androidx.compose.material.icons.filled.Print
+import androidx.compose.material.icons.filled.Share
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
 import androidx.compose.material3.HorizontalDivider
@@ -314,7 +315,11 @@ private fun CardPreview(
                 maxLines = 1,
                 overflow = TextOverflow.Ellipsis,
                 textAlign = TextAlign.Center,
-                modifier = Modifier.fillMaxWidth()
+                // Starts below the share and delete buttons, which sit in the
+                // top corners and would otherwise cover the label.
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .padding(top = closeSize - 5.dp)
             )
 
             // Fixed white background: in dark theme a QR on grey does not scan,
@@ -339,6 +344,23 @@ private fun CardPreview(
                 textAlign = TextAlign.Center,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
                 modifier = Modifier.fillMaxWidth()
+            )
+        }
+
+        // Opposite corner to the delete cross, so a slip does not share instead
+        // of removing or the other way round.
+        val (share, sharing) = rememberQrSharer()
+        IconButton(
+            onClick = { share(entry.label, entry.rawCode) },
+            enabled = !sharing,
+            modifier = Modifier
+                .align(Alignment.TopStart)
+                .size(closeSize)
+        ) {
+            Icon(
+                Icons.Filled.Share,
+                contentDescription = stringResource(R.string.share_qr),
+                modifier = Modifier.size(closeSize * 0.6f)
             )
         }
 

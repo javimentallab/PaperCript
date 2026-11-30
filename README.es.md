@@ -54,6 +54,11 @@ sustituye al que uses ahora.
 sincronización del portapapeles con el ordenador o una app de mensajería. *Copiar* la marca como
 sensible, y algunas de esas la ignoran por eso.
 
+**QR como imagen** → *Compartir el QR como imagen*, bajo el código recién cifrado o en el icono de
+cada tarjeta de la hoja, abre el menú de compartir de Android con un PNG del QR (lo mismo que la
+tarjeta impresa: etiqueta y código cifrado, nunca la contraseña). Quien lo recibe lo abre con
+*Descifrar* → *Leer el QR de una imagen*, que usa el selector de fotos del sistema y no pide permisos.
+
 > ⚠️ La lista de tarjetas pendientes solo existe en memoria mientras la app está abierta. Imprime
 > antes de cerrarla.
 

@@ -87,4 +87,15 @@
     <string name="copy_plain">평문으로 복사</string>
     <string name="autofill_fill_card">“%1$s” 채우기</string>
     <string name="autofill_fill_decrypted">복호화한 비밀번호 채우기</string>
+
+    <!-- QR as an image -->
+    <string name="share_qr">QR을 이미지로 공유</string>
+    <string name="share_qr_title">카드 QR 공유</string>
+    <string name="share_qr_note">이미지에는 인쇄한 카드와 같은 내용, 즉 라벨과 암호화된 코드만 들어가며 비밀번호는 절대 들어가지 않습니다. 마스터 비밀번호 없이는 쓸모가 없습니다.</string>
+    <string name="share_qr_failed">이미지를 만들 수 없습니다: %1$s</string>
+    <string name="read_qr_image">이미지에서 QR 읽기</string>
+    <string name="read_from_image">이미지에서 읽었습니다. 마스터 비밀번호만 입력하면 됩니다.</string>
+    <string name="image_no_qr">이 이미지에서 QR을 찾지 못했습니다.</string>
+    <string name="image_open_failed">이 이미지를 열 수 없습니다.</string>
+    <string name="image_pick_card">이 이미지에 카드가 여러 장 있습니다. 어느 것인가요?</string>
 </resources>

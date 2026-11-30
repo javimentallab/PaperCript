@@ -116,4 +116,15 @@
     <string name="copy_plain">Copia in chiaro</string>
     <string name="autofill_fill_card">Compila «%1$s»</string>
     <string name="autofill_fill_decrypted">Compila la password decifrata</string>
+
+    <!-- QR as an image -->
+    <string name="share_qr">Condividi il QR come immagine</string>
+    <string name="share_qr_title">Condividi il QR della tessera</string>
+    <string name="share_qr_note">L\'immagine contiene le stesse informazioni della tessera stampata: l\'etichetta e il codice cifrato, mai la password. Senza la password principale non vale nulla.</string>
+    <string name="share_qr_failed">Impossibile creare l\'immagine: %1$s</string>
+    <string name="read_qr_image">Leggi il QR da un\'immagine</string>
+    <string name="read_from_image">Letto dall\'immagine. Manca solo la password principale.</string>
+    <string name="image_no_qr">Nessun QR in questa immagine.</string>
+    <string name="image_open_failed">Impossibile aprire questa immagine.</string>
+    <string name="image_pick_card">L\'immagine contiene più tessere. Quale?</string>
 </resources>

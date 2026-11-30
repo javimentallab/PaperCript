@@ -102,4 +102,15 @@
     <string name="copy_plain">平文でコピー</string>
     <string name="autofill_fill_card">「%1$s」を入力</string>
     <string name="autofill_fill_decrypted">復号したパスワードを入力</string>
+
+    <!-- QR as an image -->
+    <string name="share_qr">QR を画像で共有</string>
+    <string name="share_qr_title">カードの QR を共有</string>
+    <string name="share_qr_note">画像に入るのは印刷したカードと同じ、ラベルと暗号化されたコードだけで、パスワードは入りません。マスターパスワードがなければ何の価値もありません。</string>
+    <string name="share_qr_failed">画像を作成できませんでした:%1$s</string>
+    <string name="read_qr_image">画像から QR を読み取る</string>
+    <string name="read_from_image">画像から読み取りました。あとはマスターパスワードだけです。</string>
+    <string name="image_no_qr">この画像に QR が見つかりません。</string>
+    <string name="image_open_failed">この画像を開けませんでした。</string>
+    <string name="image_pick_card">この画像には複数のカードがあります。どれにしますか?</string>
 </resources>

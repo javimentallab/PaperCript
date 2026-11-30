@@ -87,4 +87,15 @@
     <string name="copy_plain">คัดลอกเป็นข้อความธรรมดา</string>
     <string name="autofill_fill_card">กรอก “%1$s”</string>
     <string name="autofill_fill_decrypted">กรอกรหัสผ่านที่ถอดรหัสแล้ว</string>
+
+    <!-- QR as an image -->
+    <string name="share_qr">แชร์ QR เป็นรูปภาพ</string>
+    <string name="share_qr_title">แชร์ QR ของบัตร</string>
+    <string name="share_qr_note">รูปภาพมีข้อมูลเดียวกับบัตรที่พิมพ์ คือป้ายชื่อและรหัสที่เข้ารหัสแล้ว ไม่มีรหัสผ่านเด็ดขาด หากไม่มีรหัสผ่านหลักก็ไม่มีค่า</string>
+    <string name="share_qr_failed">สร้างรูปภาพไม่ได้: %1$s</string>
+    <string name="read_qr_image">อ่าน QR จากรูปภาพ</string>
+    <string name="read_from_image">อ่านจากรูปภาพแล้ว ขาดเพียงรหัสผ่านหลัก</string>
+    <string name="image_no_qr">ไม่พบ QR ในรูปภาพนี้</string>
+    <string name="image_open_failed">เปิดรูปภาพนี้ไม่ได้</string>
+    <string name="image_pick_card">รูปภาพนี้มีบัตรหลายใบ เลือกใบไหน</string>
 </resources>

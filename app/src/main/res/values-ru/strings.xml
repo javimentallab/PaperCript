@@ -96,4 +96,15 @@
     <string name="copy_plain">Копировать открытым текстом</string>
     <string name="autofill_fill_card">Заполнить: %1$s</string>
     <string name="autofill_fill_decrypted">Вставить расшифрованный пароль</string>
+
+    <!-- QR as an image -->
+    <string name="share_qr">Поделиться QR как изображением</string>
+    <string name="share_qr_title">Поделиться QR карточки</string>
+    <string name="share_qr_note">На изображении то же, что и на напечатанной карточке: метка и зашифрованный код, но никогда не пароль. Без мастер-пароля оно ничего не стоит.</string>
+    <string name="share_qr_failed">Не удалось создать изображение: %1$s</string>
+    <string name="read_qr_image">Прочитать QR с изображения</string>
+    <string name="read_from_image">Прочитано с изображения. Не хватает только мастер-пароля.</string>
+    <string name="image_no_qr">На этом изображении нет QR.</string>
+    <string name="image_open_failed">Не удалось открыть это изображение.</string>
+    <string name="image_pick_card">На изображении несколько карточек. Какую выбрать?</string>
 </resources>

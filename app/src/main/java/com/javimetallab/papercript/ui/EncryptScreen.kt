@@ -219,6 +219,17 @@ fun EncryptScreen(
                 Text(stringResource(R.string.add_to_sheet))
             }
 
+            // The same QR as the printed card, as an image to send by chat.
+            ShareQrButton(
+                label = SecretCodec.sanitizeLabel(label),
+                code = Base32.normalize(value),
+                modifier = Modifier.fillMaxWidth()
+            )
+            Text(
+                stringResource(R.string.share_qr_note),
+                style = MaterialTheme.typography.bodySmall
+            )
+
             Text(
                 stringResource(R.string.handwrite_note),
                 style = MaterialTheme.typography.bodySmall

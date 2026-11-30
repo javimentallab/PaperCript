@@ -114,4 +114,15 @@
     <string name="copy_plain">Copia en clar</string>
     <string name="autofill_fill_card">Emplena «%1$s»</string>
     <string name="autofill_fill_decrypted">Emplena la contrasenya desxifrada</string>
+
+    <!-- QR as an image -->
+    <string name="share_qr">Comparteix el QR com a imatge</string>
+    <string name="share_qr_title">Comparteix el QR de la targeta</string>
+    <string name="share_qr_note">La imatge porta el mateix que la targeta impresa: l\'etiqueta i el codi xifrat, mai la contrasenya. Sense la clau mestra no val res.</string>
+    <string name="share_qr_failed">No s\'ha pogut crear la imatge: %1$s</string>
+    <string name="read_qr_image">Llegeix el QR d\'una imatge</string>
+    <string name="read_from_image">Llegit de la imatge. Només falta la clau mestra.</string>
+    <string name="image_no_qr">No hi ha cap QR en aquesta imatge.</string>
+    <string name="image_open_failed">No s\'ha pogut obrir aquesta imatge.</string>
+    <string name="image_pick_card">La imatge té diverses targetes. Quina?</string>
 </resources>

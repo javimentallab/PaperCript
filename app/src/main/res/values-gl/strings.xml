@@ -114,4 +114,15 @@
     <string name="copy_plain">Copiar en claro</string>
     <string name="autofill_fill_card">Encher «%1$s»</string>
     <string name="autofill_fill_decrypted">Encher o contrasinal descifrado</string>
+
+    <!-- QR as an image -->
+    <string name="share_qr">Compartir o QR como imaxe</string>
+    <string name="share_qr_title">Compartir o QR da tarxeta</string>
+    <string name="share_qr_note">A imaxe leva o mesmo que a tarxeta impresa: a etiqueta e o código cifrado, nunca o contrasinal. Sen a chave mestra non vale nada.</string>
+    <string name="share_qr_failed">Non se puido crear a imaxe: %1$s</string>
+    <string name="read_qr_image">Ler o QR dunha imaxe</string>
+    <string name="read_from_image">Lido da imaxe. Só falta a chave mestra.</string>
+    <string name="image_no_qr">Non hai ningún QR nesa imaxe.</string>
+    <string name="image_open_failed">Non se puido abrir esa imaxe.</string>
+    <string name="image_pick_card">Hai varias tarxetas na imaxe. Cal?</string>
 </resources>

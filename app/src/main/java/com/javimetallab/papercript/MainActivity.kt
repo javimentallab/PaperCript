@@ -35,8 +35,12 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.core.content.ContextCompat
+import androidx.lifecycle.lifecycleScope
 import androidx.lifecycle.viewmodel.compose.viewModel
+import com.javimetallab.papercript.qr.QrImageFiles
 import com.javimetallab.papercript.security.SecureClipboard
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.launch
 import com.javimetallab.papercript.sheet.SheetEntry
 import com.javimetallab.papercript.sheet.SheetViewModel
 import com.javimetallab.papercript.ui.DecryptScreen
@@ -60,6 +64,11 @@ class MainActivity : ComponentActivity() {
             WindowManager.LayoutParams.FLAG_SECURE,
             WindowManager.LayoutParams.FLAG_SECURE
         )
+
+        // A QR image shared in an earlier run has done its job by now.
+        if (savedInstanceState == null) {
+            lifecycleScope.launch(Dispatchers.IO) { QrImageFiles.clearShared(applicationContext) }
+        }
 
         cameraGranted = ContextCompat.checkSelfPermission(
             this, Manifest.permission.CAMERA

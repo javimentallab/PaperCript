@@ -90,4 +90,15 @@
     <string name="copy_plain">सादे टेक्स्ट में कॉपी करें</string>
     <string name="autofill_fill_card">“%1$s” भरें</string>
     <string name="autofill_fill_decrypted">डिक्रिप्ट किया गया पासवर्ड भरें</string>
+
+    <!-- QR as an image -->
+    <string name="share_qr">QR को इमेज के रूप में शेयर करें</string>
+    <string name="share_qr_title">कार्ड का QR शेयर करें</string>
+    <string name="share_qr_note">इमेज में वही है जो छपे कार्ड पर है: लेबल और एन्क्रिप्टेड कोड, पासवर्ड कभी नहीं। मास्टर पासवर्ड के बिना यह बेकार है।</string>
+    <string name="share_qr_failed">इमेज नहीं बन सकी: %1$s</string>
+    <string name="read_qr_image">इमेज से QR पढ़ें</string>
+    <string name="read_from_image">इमेज से पढ़ लिया। सिर्फ़ मास्टर पासवर्ड बाकी है।</string>
+    <string name="image_no_qr">इस इमेज में कोई QR नहीं मिला।</string>
+    <string name="image_open_failed">यह इमेज नहीं खुल सकी।</string>
+    <string name="image_pick_card">इस इमेज में कई कार्ड हैं। कौन-सा?</string>
 </resources>

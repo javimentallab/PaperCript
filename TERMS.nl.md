@@ -1,12 +1,12 @@
 # Algemene gebruiksvoorwaarden — PaperCript (via Google Play gedistribueerde versie)
 
-*Laatst bijgewerkt: 8 november 2026*
+*Laatst bijgewerkt: 1 december 2026*
 
 *[English](TERMS.md) · [Español](TERMS.es.md) · [Deutsch](TERMS.de.md) · [Français](TERMS.fr.md) · [Italiano](TERMS.it.md) · [Nederlands](TERMS.nl.md) · [Polski](TERMS.pl.md) · [Português](TERMS.pt.md) · [Русский](TERMS.ru.md) · [Українська](TERMS.uk.md) · [简体中文](TERMS.zh-CN.md) · [日本語](TERMS.ja.md) · [한국어](TERMS.ko.md) · [ไทย](TERMS.th.md) · [हिन्दी](TERMS.hi.md) · [Català](TERMS.ca.md) · [Galego](TERMS.gl.md) · [Euskara](TERMS.eu.md)*
 
 **1. Identificatie van de Aanbieder.** De applicatie PaperCript (de “App”) wordt op Google Play aangeboden door Javier Comyn Pérez, met adres te calle Olivos, número 36, 28670 Villaviciosa de Odón, Madrid, España (de “Aanbieder”). Elke mededeling met betrekking tot deze voorwaarden kan aan de Aanbieder worden gericht via jotacomyn@gmail.com of via https://github.com/javimentallab/PaperCript/issues.
 
-**2. Voorwerp en licentie.** Deze voorwaarden regelen het gebruik van de via Google Play gedistribueerde App. De aanschaf ervan verleent de Gebruiker een gebruikslicentie, tegen eenmalige betaling, op zijn apparaten en onder de voorwaarden die Google Play toestaat. De broncode van de App wordt afzonderlijk gedistribueerd onder de licentie PolyForm Noncommercial 1.0.0; deze voorwaarden zijn uitsluitend van toepassing op de via Google Play gedistribueerde versie.
+**2. Voorwerp en licentie.** Deze voorwaarden regelen het gebruik van de via Google Play gedistribueerde App. De aanschaf ervan verleent de Gebruiker een gebruikslicentie, tegen eenmalige betaling, op zijn apparaten en onder de voorwaarden die Google Play toestaat. De broncode van de App wordt afzonderlijk gedistribueerd onder de licentie PolyForm Noncommercial 1.0.0. De aanschaf van de App verleent geen rechten op de broncode ervan. Deze voorwaarden zijn uitsluitend van toepassing op de via Google Play gedistribueerde versie.
 
 **3. Verantwoordelijkheid van de Gebruiker voor zijn wachtwoorden.** De toegang tot de wachtwoorden van de Gebruiker is afhankelijk van zijn hoofdwachtwoord en van de kaarten die hij afdrukt. Het hoofdwachtwoord kan niet worden hersteld: bij vergetelheid, of bij verlies van een kaart die het enige exemplaar van een wachtwoord bevat, kan dat wachtwoord op geen enkele wijze worden hersteld. Alvorens een oorspronkelijk wachtwoord te verwijderen, dient de Gebruiker te controleren of de betreffende kaart correct wordt ontsleuteld.
 

@@ -1,12 +1,12 @@
 # Termos gerais de utilização — PaperCript (versão distribuída no Google Play)
 
-*Última atualização: 8 de novembro de 2026*
+*Última atualização: 1 de dezembro de 2026*
 
 *[English](TERMS.md) · [Español](TERMS.es.md) · [Deutsch](TERMS.de.md) · [Français](TERMS.fr.md) · [Italiano](TERMS.it.md) · [Nederlands](TERMS.nl.md) · [Polski](TERMS.pl.md) · [Português](TERMS.pt.md) · [Русский](TERMS.ru.md) · [Українська](TERMS.uk.md) · [简体中文](TERMS.zh-CN.md) · [日本語](TERMS.ja.md) · [한국어](TERMS.ko.md) · [ไทย](TERMS.th.md) · [हिन्दी](TERMS.hi.md) · [Català](TERMS.ca.md) · [Galego](TERMS.gl.md) · [Euskara](TERMS.eu.md)*
 
 **1. Identificação do Fornecedor.** A aplicação PaperCript (a «Aplicação») é disponibilizada no Google Play por Javier Comyn Pérez, com domicílio em calle Olivos, número 36, 28670 Villaviciosa de Odón, Madrid, España (o «Fornecedor»). Qualquer comunicação relativa aos presentes termos pode ser dirigida ao Fornecedor através de jotacomyn@gmail.com ou de https://github.com/javimentallab/PaperCript/issues.
 
-**2. Objeto e licença.** Os presentes termos regulam a utilização da Aplicação distribuída através do Google Play. A sua aquisição confere ao Utilizador uma licença de utilização, mediante pagamento único, nos seus dispositivos e nos termos que o Google Play permita. O código-fonte da Aplicação é distribuído separadamente ao abrigo da licença PolyForm Noncommercial 1.0.0; os presentes termos aplicam-se apenas à versão distribuída no Google Play.
+**2. Objeto e licença.** Os presentes termos regulam a utilização da Aplicação distribuída através do Google Play. A sua aquisição confere ao Utilizador uma licença de utilização, mediante pagamento único, nos seus dispositivos e nos termos que o Google Play permita. O código-fonte da Aplicação é distribuído separadamente ao abrigo da licença PolyForm Noncommercial 1.0.0. A aquisição da Aplicação não confere direitos sobre o seu código-fonte. Os presentes termos aplicam-se apenas à versão distribuída no Google Play.
 
 **3. Responsabilidade do Utilizador relativamente às suas palavras-passe.** O acesso às palavras-passe do Utilizador depende da sua palavra-passe mestra e dos cartões que imprimir. A palavra-passe mestra não pode ser recuperada: em caso de esquecimento, ou de perda de um cartão que contenha a única cópia de uma palavra-passe, essa palavra-passe não poderá ser recuperada por nenhum meio. Antes de descartar uma palavra-passe original, o Utilizador deverá verificar que o cartão correspondente é decifrado corretamente.
 

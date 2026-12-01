@@ -1,12 +1,12 @@
 # Condiciones generales de uso — PaperCript (versión distribuida en Google Play)
 
-*Última actualización: 8 de noviembre de 2026*
+*Última actualización: 1 de diciembre de 2026*
 
 *[English](TERMS.md) · [Español](TERMS.es.md) · [Deutsch](TERMS.de.md) · [Français](TERMS.fr.md) · [Italiano](TERMS.it.md) · [Nederlands](TERMS.nl.md) · [Polski](TERMS.pl.md) · [Português](TERMS.pt.md) · [Русский](TERMS.ru.md) · [Українська](TERMS.uk.md) · [简体中文](TERMS.zh-CN.md) · [日本語](TERMS.ja.md) · [한국어](TERMS.ko.md) · [ไทย](TERMS.th.md) · [हिन्दी](TERMS.hi.md) · [Català](TERMS.ca.md) · [Galego](TERMS.gl.md) · [Euskara](TERMS.eu.md)*
 
 **1. Identificación del Titular.** La aplicación PaperCript (en adelante, «la Aplicación») se ofrece en Google Play por Javier Comyn Pérez, con domicilio en calle Olivos, número 36, 28670 Villaviciosa de Odón, Madrid, España (en adelante, «el Titular»). Cualquier comunicación relativa a estas condiciones podrá dirigirse al Titular en jotacomyn@gmail.com o a través de https://github.com/javimentallab/PaperCript/issues.
 
-**2. Objeto y licencia.** Las presentes condiciones regulan el uso de la Aplicación distribuida a través de Google Play. Su adquisición otorga al Usuario una licencia de uso, mediante pago único, en sus dispositivos y en los términos que permita Google Play. El código fuente de la Aplicación se distribuye por separado bajo licencia PolyForm Noncommercial 1.0.0; estas condiciones se aplican únicamente a la versión distribuida en Google Play.
+**2. Objeto y licencia.** Las presentes condiciones regulan el uso de la Aplicación distribuida a través de Google Play. Su adquisición otorga al Usuario una licencia de uso, mediante pago único, en sus dispositivos y en los términos que permita Google Play. El código fuente de la Aplicación se distribuye por separado bajo licencia PolyForm Noncommercial 1.0.0. La adquisición de la Aplicación no otorga derechos sobre su código fuente. Estas condiciones se aplican únicamente a la versión distribuida en Google Play.
 
 **3. Responsabilidad del Usuario sobre sus contraseñas.** El acceso a las contraseñas del Usuario depende de su clave maestra y de las tarjetas que imprima. La clave maestra no puede recuperarse: en caso de olvido, o de pérdida de una tarjeta que contenga la única copia de una contraseña, dicha contraseña no podrá recuperarse por ningún medio. Antes de desechar una contraseña original, el Usuario deberá comprobar que la tarjeta correspondiente se descifra correctamente.
 

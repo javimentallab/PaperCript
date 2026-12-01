@@ -1,12 +1,12 @@
 # 一般使用条款 — PaperCript（在 Google Play 上分发的版本）
 
-*最后更新日期：2026年11月8日*
+*最后更新日期：2026年12月1日*
 
 *[English](TERMS.md) · [Español](TERMS.es.md) · [Deutsch](TERMS.de.md) · [Français](TERMS.fr.md) · [Italiano](TERMS.it.md) · [Nederlands](TERMS.nl.md) · [Polski](TERMS.pl.md) · [Português](TERMS.pt.md) · [Русский](TERMS.ru.md) · [Українська](TERMS.uk.md) · [简体中文](TERMS.zh-CN.md) · [日本語](TERMS.ja.md) · [한국어](TERMS.ko.md) · [ไทย](TERMS.th.md) · [हिन्दी](TERMS.hi.md) · [Català](TERMS.ca.md) · [Galego](TERMS.gl.md) · [Euskara](TERMS.eu.md)*
 
 **1. 提供者身份。** PaperCript 应用程序（以下简称“本应用”）由 Javier Comyn Pérez（地址：calle Olivos, número 36, 28670 Villaviciosa de Odón, Madrid, España，以下简称“提供者”）在 Google Play 上提供。有关本条款的任何通信均可通过 jotacomyn@gmail.com 或 https://github.com/javimentallab/PaperCript/issues 向提供者发送。
 
-**2. 标的和许可。** 本条款规范通过 Google Play 分发的本应用的使用。购买本应用后，用户通过一次性付款获得在其设备上并按 Google Play 允许的条件使用本应用的许可。本应用的源代码根据 PolyForm Noncommercial 1.0.0 许可证单独分发；本条款仅适用于在 Google Play 上分发的版本。
+**2. 标的和许可。** 本条款规范通过 Google Play 分发的本应用的使用。购买本应用后，用户通过一次性付款获得在其设备上并按 Google Play 允许的条件使用本应用的许可。本应用的源代码根据 PolyForm Noncommercial 1.0.0 许可证单独分发。购买本应用不授予对其源代码的任何权利。本条款仅适用于在 Google Play 上分发的版本。
 
 **3. 用户对其密码的责任。** 对用户密码的访问取决于其主密码和其打印的卡片。主密码无法找回：如果忘记主密码，或丢失载有某一密码唯一副本的卡片，则该密码无法通过任何方式找回。在丢弃原始密码之前，用户应确认相应的卡片能够正确解密。
 

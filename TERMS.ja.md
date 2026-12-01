@@ -1,12 +1,12 @@
 # 一般利用規約 — PaperCript（Google Play で配布される版）
 
-*最終更新日：2026年11月8日*
+*最終更新日：2026年12月1日*
 
 *[English](TERMS.md) · [Español](TERMS.es.md) · [Deutsch](TERMS.de.md) · [Français](TERMS.fr.md) · [Italiano](TERMS.it.md) · [Nederlands](TERMS.nl.md) · [Polski](TERMS.pl.md) · [Português](TERMS.pt.md) · [Русский](TERMS.ru.md) · [Українська](TERMS.uk.md) · [简体中文](TERMS.zh-CN.md) · [日本語](TERMS.ja.md) · [한국어](TERMS.ko.md) · [ไทย](TERMS.th.md) · [हिन्दी](TERMS.hi.md) · [Català](TERMS.ca.md) · [Galego](TERMS.gl.md) · [Euskara](TERMS.eu.md)*
 
 **1. 提供者の表示。** アプリケーション PaperCript（以下「本アプリ」という。）は、Javier Comyn Pérez（住所：calle Olivos, número 36, 28670 Villaviciosa de Odón, Madrid, España。以下「提供者」という。）が Google Play において提供するものである。本規約に関する連絡は、jotacomyn@gmail.com 宛てに、又は https://github.com/javimentallab/PaperCript/issues を通じて、提供者に対して行うことができる。
 
-**2. 目的及びライセンス。** 本規約は、Google Play を通じて配布される本アプリの使用について定めるものである。本アプリの取得は、一回限りの支払により、利用者の端末において、Google Play が認める条件で本アプリを使用するライセンスを利用者に付与する。本アプリのソースコードは、PolyForm Noncommercial 1.0.0 ライセンスの下で別途配布されており、本規約は、Google Play で配布される版にのみ適用される。
+**2. 目的及びライセンス。** 本規約は、Google Play を通じて配布される本アプリの使用について定めるものである。本アプリの取得は、一回限りの支払により、利用者の端末において、Google Play が認める条件で本アプリを使用するライセンスを利用者に付与する。本アプリのソースコードは、PolyForm Noncommercial 1.0.0 ライセンスの下で別途配布されている。本アプリの取得は、そのソースコードに関するいかなる権利も付与しない。本規約は、Google Play で配布される版にのみ適用される。
 
 **3. パスワードに関する利用者の責任。** 利用者のパスワードへのアクセスは、利用者のマスターパスワード及び利用者が印刷するカードに依存する。マスターパスワードは復元することができない。これを忘れた場合、又はパスワードの唯一の写しを含むカードを紛失した場合には、当該パスワードは、いかなる手段によっても復元することができない。元のパスワードを廃棄する前に、利用者は、対応するカードが正しく復号されることを確認しなければならない。
 

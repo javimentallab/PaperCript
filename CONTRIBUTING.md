@@ -22,4 +22,4 @@ It needs JDK 21.
 - **Dependencies:** a new one needs a permissive licence (MIT, BSD, Apache…). Check it before adding it. After changing dependencies, refresh `app/gradle.lockfile`, the list that Trivy reads: `./gradlew -I gradle/dependency-lock.init.gradle :app:dependencies --write-locks`.
 - **Private data:** no personal paths, hostnames, IP addresses or tokens in the code, the history or the screenshots.
 - **Interface text:** new text goes in every language, and has to fit on screen in all of them. Texts are in `app/src/main/res/values*/strings.xml`, and the store texts in `fastlane/metadata/android/`.
-- **Licence:** your contribution is released under the project's [PolyForm Noncommercial licence](LICENSE), and you allow the maintainer to license it under other terms as well, including commercial ones.
+- **Licence:** before I accept your code, I will ask you to sign a written agreement assigning me the rights to it (*cesión de derechos*, article 45 of the Spanish Intellectual Property Law), so that I can also distribute it under other terms, including commercial ones.

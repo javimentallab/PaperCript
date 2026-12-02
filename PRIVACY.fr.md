@@ -6,7 +6,7 @@
 
 ## 1. Responsable du traitement
 
-L'application PaperCript (l'« Application ») est publiée sur Google Play par Javier Comyn Pérez, domicilié à calle Olivos, número 36, 28670 Villaviciosa de Odón, Madrid, España (le « Fournisseur »), sous le nom de développeur javimentallab. Le Fournisseur est le responsable du traitement des données à caractère personnel visées dans la présente politique, et l'Utilisateur peut contacter le Fournisseur à l'adresse jotacomyn@gmail.com.
+L'application PaperCript (l'« Application ») est publiée sur Google Play, Huawei AppGallery et ONE store (collectivement, les « Boutiques ») par Javier Comyn Pérez, domicilié à calle Olivos, número 36, 28670 Villaviciosa de Odón, Madrid, España (le « Fournisseur »), sous le nom de développeur javimentallab. Le Fournisseur est le responsable du traitement des données à caractère personnel visées dans la présente politique, et l'Utilisateur peut contacter le Fournisseur à l'adresse jotacomyn@gmail.com.
 
 ## 2. Absence de traitement de données à caractère personnel dans l'Application
 
@@ -35,7 +35,7 @@ Si l'Utilisateur utilise la fonction Copier, la valeur est transférée dans le 
 
 ## 8. Données d'achat
 
-L'Application est achetée via Google Play, qui gère le paiement conformément à ses propres conditions et à sa propre politique de confidentialité. Le Fournisseur ne reçoit pas les informations de paiement de l'Utilisateur. Pour chaque commande, Google fournit au Fournisseur des données limitées, telles que le numéro de commande, la date, le montant et le pays de l'acheteur.
+L'Application est achetée via l'une des Boutiques, qui gère le paiement conformément à ses propres conditions et à sa propre politique de confidentialité. Le Fournisseur ne reçoit pas les informations de paiement de l'Utilisateur. Pour chaque commande, la Boutique concernée fournit au Fournisseur des données limitées, telles que le numéro de commande, la date, le montant et le pays de l'acheteur.
 
 Conformément à l'article 13 du règlement (UE) 2016/679 du Parlement européen et du Conseil du 27 avril 2016 (règlement général sur la protection des données), les informations suivantes sont fournies :
 

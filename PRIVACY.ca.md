@@ -6,7 +6,7 @@
 
 ## 1. Responsable del tractament
 
-L'aplicació PaperCript (l'«Aplicació») és publicada a Google Play per Javier Comyn Pérez, amb domicili a calle Olivos, número 36, 28670 Villaviciosa de Odón, Madrid, España (el «Prestador»), sota el nom de desenvolupador javimentallab. El Prestador és el responsable del tractament de les dades personals a què es refereix aquesta política, i l'Usuari pot contactar amb el Prestador a l'adreça jotacomyn@gmail.com.
+L'aplicació PaperCript (l'«Aplicació») és publicada a Google Play, Huawei AppGallery i ONE store (conjuntament, les «Botigues») per Javier Comyn Pérez, amb domicili a calle Olivos, número 36, 28670 Villaviciosa de Odón, Madrid, España (el «Prestador»), sota el nom de desenvolupador javimentallab. El Prestador és el responsable del tractament de les dades personals a què es refereix aquesta política, i l'Usuari pot contactar amb el Prestador a l'adreça jotacomyn@gmail.com.
 
 ## 2. Absència de tractament de dades personals a l'Aplicació
 
@@ -35,7 +35,7 @@ Si l'Usuari utilitza la funció Copia, el valor es transfereix al porta-retalls 
 
 ## 8. Dades de compra
 
-L'Aplicació s'adquireix a través de Google Play, que gestiona el pagament d'acord amb les seves pròpies condicions i la seva política de privadesa. El Prestador no rep les dades de pagament de l'Usuari. Per a cada comanda, Google facilita al Prestador dades limitades, com ara el número de comanda, la data, l'import i el país del comprador.
+L'Aplicació s'adquireix a través d'una de les Botigues, que gestiona el pagament d'acord amb les seves pròpies condicions i la seva política de privadesa. El Prestador no rep les dades de pagament de l'Usuari. Per a cada comanda, la Botiga corresponent facilita al Prestador dades limitades, com ara el número de comanda, la data, l'import i el país del comprador.
 
 D'acord amb el que exigeix l'article 13 del Reglament (UE) 2016/679 del Parlament Europeu i del Consell, de 27 d'abril de 2016 (Reglament general de protecció de dades), es facilita la informació següent:
 

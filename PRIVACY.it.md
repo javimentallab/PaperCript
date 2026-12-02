@@ -6,7 +6,7 @@
 
 ## 1. Titolare del trattamento
 
-L'applicazione PaperCript (l'«App») è pubblicata su Google Play da Javier Comyn Pérez, con indirizzo in calle Olivos, número 36, 28670 Villaviciosa de Odón, Madrid, España (il «Fornitore»), con il nome di sviluppatore javimentallab. Il Fornitore è il titolare del trattamento dei dati personali di cui alla presente informativa e l'Utente può contattare il Fornitore all'indirizzo jotacomyn@gmail.com.
+L'applicazione PaperCript (l'«App») è pubblicata su Google Play, Huawei AppGallery e ONE store (congiuntamente, gli «Store») da Javier Comyn Pérez, con indirizzo in calle Olivos, número 36, 28670 Villaviciosa de Odón, Madrid, España (il «Fornitore»), con il nome di sviluppatore javimentallab. Il Fornitore è il titolare del trattamento dei dati personali di cui alla presente informativa e l'Utente può contattare il Fornitore all'indirizzo jotacomyn@gmail.com.
 
 ## 2. Assenza di trattamento di dati personali nell'App
 
@@ -35,7 +35,7 @@ Se l'Utente utilizza la funzione Copia, il valore è trasferito negli appunti di
 
 ## 8. Dati di acquisto
 
-L'App è acquistata tramite Google Play, che gestisce il pagamento secondo i propri termini e la propria informativa sulla privacy. Il Fornitore non riceve i dati di pagamento dell'Utente. Per ciascun ordine, Google fornisce al Fornitore dati limitati, quali il numero d'ordine, la data, l'importo e il Paese dell'acquirente.
+L'App è acquistata tramite uno degli Store, che gestisce il pagamento secondo i propri termini e la propria informativa sulla privacy. Il Fornitore non riceve i dati di pagamento dell'Utente. Per ciascun ordine, lo Store interessato fornisce al Fornitore dati limitati, quali il numero d'ordine, la data, l'importo e il Paese dell'acquirente.
 
 Ai sensi dell'articolo 13 del regolamento (UE) 2016/679 del Parlamento europeo e del Consiglio, del 27 aprile 2016 (regolamento generale sulla protezione dei dati), si forniscono le seguenti informazioni:
 

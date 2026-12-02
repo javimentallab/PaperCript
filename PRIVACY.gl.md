@@ -6,7 +6,7 @@
 
 ## 1. Responsable do tratamento
 
-A aplicación PaperCript (a «Aplicación») é publicada en Google Play por Javier Comyn Pérez, con domicilio en calle Olivos, número 36, 28670 Villaviciosa de Odón, Madrid, España (o «Prestador»), baixo o nome de desenvolvedor javimentallab. O Prestador é o responsable do tratamento dos datos persoais a que se refire esta política, e o Usuario pode contactar co Prestador no enderezo jotacomyn@gmail.com.
+A aplicación PaperCript (a «Aplicación») é publicada en Google Play, Huawei AppGallery e ONE store (conxuntamente, as «Tendas») por Javier Comyn Pérez, con domicilio en calle Olivos, número 36, 28670 Villaviciosa de Odón, Madrid, España (o «Prestador»), baixo o nome de desenvolvedor javimentallab. O Prestador é o responsable do tratamento dos datos persoais a que se refire esta política, e o Usuario pode contactar co Prestador no enderezo jotacomyn@gmail.com.
 
 ## 2. Ausencia de tratamento de datos persoais na Aplicación
 
@@ -35,7 +35,7 @@ Se o Usuario utiliza a función Copiar, o valor transfírese ao portapapeis de A
 
 ## 8. Datos de compra
 
-A Aplicación adquírese a través de Google Play, que xestiona o pagamento conforme ás súas propias condicións e á súa política de privacidade. O Prestador non recibe os datos de pagamento do Usuario. Por cada pedido, Google facilita ao Prestador datos limitados, como o número de pedido, a data, o importe e o país do comprador.
+A Aplicación adquírese a través dunha das Tendas, que xestiona o pagamento conforme ás súas propias condicións e á súa política de privacidade. O Prestador non recibe os datos de pagamento do Usuario. Por cada pedido, a Tenda correspondente facilita ao Prestador datos limitados, como o número de pedido, a data, o importe e o país do comprador.
 
 Conforme ao exixido polo artigo 13 do Regulamento (UE) 2016/679 do Parlamento Europeo e do Consello, do 27 de abril de 2016 (Regulamento xeral de protección de datos), facilítase a seguinte información:
 

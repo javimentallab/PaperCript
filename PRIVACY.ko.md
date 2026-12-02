@@ -6,7 +6,7 @@
 
 ## 1. 개인정보처리자
 
-PaperCript 애플리케이션(이하 “본 앱”)은 calle Olivos, número 36, 28670 Villaviciosa de Odón, Madrid, España에 주소를 둔 Javier Comyn Pérez(이하 “제공자”)가 개발자명 javimentallab으로 Google Play에 게시합니다. 제공자는 본 방침에서 언급하는 개인정보의 처리자이며, 이용자는 jotacomyn@gmail.com으로 제공자에게 연락할 수 있습니다.
+PaperCript 애플리케이션(이하 “본 앱”)은 calle Olivos, número 36, 28670 Villaviciosa de Odón, Madrid, España에 주소를 둔 Javier Comyn Pérez(이하 “제공자”)가 개발자명 javimentallab으로 Google Play, Huawei AppGallery 및 ONE store(이하 통칭하여 “스토어”)에 게시합니다. 제공자는 본 방침에서 언급하는 개인정보의 처리자이며, 이용자는 jotacomyn@gmail.com으로 제공자에게 연락할 수 있습니다.
 
 ## 2. 본 앱에서의 개인정보 미처리
 
@@ -35,7 +35,7 @@ PaperCript 애플리케이션(이하 “본 앱”)은 calle Olivos, número 36,
 
 ## 8. 구매 데이터
 
-본 앱은 Google Play를 통해 구매되며, 결제는 Google Play가 자체 약관 및 개인정보 처리방침에 따라 처리합니다. 제공자는 이용자의 결제 정보를 받지 않습니다. Google은 주문별로 주문 번호, 날짜, 금액, 구매자의 국가 등 제한된 데이터를 제공자에게 제공합니다.
+본 앱은 스토어 중 하나를 통해 구매되며, 결제는 해당 스토어가 자체 약관 및 개인정보 처리방침에 따라 처리합니다. 제공자는 이용자의 결제 정보를 받지 않습니다. 해당 스토어는 주문별로 주문 번호, 날짜, 금액, 구매자의 국가 등 제한된 데이터를 제공자에게 제공합니다.
 
 2016년 4월 27일 유럽의회 및 이사회 규정 (EU) 2016/679(일반 개인정보 보호법) 제13조에 따라 다음 정보를 제공합니다.
 

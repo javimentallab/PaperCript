@@ -6,7 +6,7 @@
 
 ## 1. Responsable del tratamiento
 
-La aplicación PaperCript (en adelante, «la Aplicación») se publica en Google Play por Javier Comyn Pérez, con domicilio en calle Olivos, número 36, 28670 Villaviciosa de Odón, Madrid, España (en adelante, «el Titular»), con el nombre de desarrollador javimentallab. El Titular es el responsable del tratamiento de los datos personales a que se refiere esta política, y el Usuario puede dirigirse a él en jotacomyn@gmail.com.
+La aplicación PaperCript (en adelante, «la Aplicación») se publica en Google Play, Huawei AppGallery y ONE store (en adelante, conjuntamente, «las Tiendas») por Javier Comyn Pérez, con domicilio en calle Olivos, número 36, 28670 Villaviciosa de Odón, Madrid, España (en adelante, «el Titular»), con el nombre de desarrollador javimentallab. El Titular es el responsable del tratamiento de los datos personales a que se refiere esta política, y el Usuario puede dirigirse a él en jotacomyn@gmail.com.
 
 ## 2. Ausencia de tratamiento de datos personales en la Aplicación
 
@@ -35,7 +35,7 @@ Si el Usuario utiliza la función Copiar, el valor se transfiere al portapapeles
 
 ## 8. Datos de la compra
 
-La compra de la Aplicación se realiza a través de Google Play, que gestiona el pago conforme a sus propias condiciones y a su política de privacidad. El Titular no recibe los datos de pago del Usuario. De cada pedido, Google facilita al Titular datos limitados, como el número de pedido, la fecha, el importe y el país del comprador.
+La compra de la Aplicación se realiza a través de una de las Tiendas, que gestiona el pago conforme a sus propias condiciones y a su política de privacidad. El Titular no recibe los datos de pago del Usuario. De cada pedido, la Tienda correspondiente facilita al Titular datos limitados, como el número de pedido, la fecha, el importe y el país del comprador.
 
 Por exigencia del artículo 13 del Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, General de Protección de Datos, se señala lo siguiente:
 

@@ -6,7 +6,7 @@
 
 ## 1. 数据控制者
 
-PaperCript 应用程序（以下简称“本应用”）由 Javier Comyn Pérez（地址：calle Olivos, número 36, 28670 Villaviciosa de Odón, Madrid, España，以下简称“提供者”）以开发者名称 javimentallab 在 Google Play 上发布。提供者是本政策所述个人数据的控制者，用户可通过 jotacomyn@gmail.com 与提供者联系。
+PaperCript 应用程序（以下简称“本应用”）由 Javier Comyn Pérez（地址：calle Olivos, número 36, 28670 Villaviciosa de Odón, Madrid, España，以下简称“提供者”）以开发者名称 javimentallab 在 Google Play、Huawei AppGallery 和 ONE store（以下合称“应用商店”）上发布。提供者是本政策所述个人数据的控制者，用户可通过 jotacomyn@gmail.com 与提供者联系。
 
 ## 2. 本应用不处理个人数据
 
@@ -35,7 +35,7 @@ PaperCript 应用程序（以下简称“本应用”）由 Javier Comyn Pérez�
 
 ## 8. 购买数据
 
-本应用通过 Google Play 购买，Google Play 根据其自身的条款和隐私政策处理付款。提供者不会收到用户的付款详细信息。对于每笔订单，Google 向提供者提供有限的数据，例如订单号、日期、金额和买方所在国家。
+本应用通过其中一家应用商店购买，该应用商店根据其自身的条款和隐私政策处理付款。提供者不会收到用户的付款详细信息。对于每笔订单，相应的应用商店向提供者提供有限的数据，例如订单号、日期、金额和买方所在国家。
 
 根据欧洲议会和理事会2016年4月27日第(EU)2016/679号条例（《通用数据保护条例》）第13条的要求，现提供以下信息：
 

@@ -6,7 +6,7 @@
 
 ## 1. Verwerkingsverantwoordelijke
 
-De applicatie PaperCript (de “App”) wordt op Google Play gepubliceerd door Javier Comyn Pérez, met adres te calle Olivos, número 36, 28670 Villaviciosa de Odón, Madrid, España (de “Aanbieder”), onder de ontwikkelaarsnaam javimentallab. De Aanbieder is de verwerkingsverantwoordelijke voor de in dit privacybeleid bedoelde persoonsgegevens, en de Gebruiker kan contact opnemen met de Aanbieder via jotacomyn@gmail.com.
+De applicatie PaperCript (de “App”) wordt op Google Play, Huawei AppGallery en ONE store (samen de “Stores”) gepubliceerd door Javier Comyn Pérez, met adres te calle Olivos, número 36, 28670 Villaviciosa de Odón, Madrid, España (de “Aanbieder”), onder de ontwikkelaarsnaam javimentallab. De Aanbieder is de verwerkingsverantwoordelijke voor de in dit privacybeleid bedoelde persoonsgegevens, en de Gebruiker kan contact opnemen met de Aanbieder via jotacomyn@gmail.com.
 
 ## 2. Geen verwerking van persoonsgegevens in de App
 
@@ -35,7 +35,7 @@ Indien de Gebruiker de functie Kopiëren gebruikt, wordt de waarde overgebracht 
 
 ## 8. Aankoopgegevens
 
-De App wordt aangekocht via Google Play, dat de betaling afhandelt overeenkomstig zijn eigen voorwaarden en privacybeleid. De Aanbieder ontvangt de betaalgegevens van de Gebruiker niet. Voor elke bestelling verstrekt Google aan de Aanbieder beperkte gegevens, zoals het bestelnummer, de datum, het bedrag en het land van de koper.
+De App wordt aangekocht via een van de Stores, die de betaling afhandelt overeenkomstig zijn eigen voorwaarden en privacybeleid. De Aanbieder ontvangt de betaalgegevens van de Gebruiker niet. Voor elke bestelling verstrekt de betrokken Store aan de Aanbieder beperkte gegevens, zoals het bestelnummer, de datum, het bedrag en het land van de koper.
 
 Overeenkomstig artikel 13 van Verordening (EU) 2016/679 van het Europees Parlement en de Raad van 27 april 2016 (algemene verordening gegevensbescherming) wordt de volgende informatie verstrekt:
 

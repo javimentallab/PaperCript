@@ -17,6 +17,9 @@ You encrypt a password with your master password, the app turns it into a card w
 code, and you print an A4 sheet of cut-out cards. To get a password back, you scan its QR
 and type the master password.
 
+A card can also travel as an image: share its QR from the app and read it back from a photo
+or a screenshot. The image carries the same as the printed card, never the password.
+
 The point is that **losing the paper costs you nothing**: a card is worthless without the
 master password. Keep them in a drawer, split them up, or leave a copy at a friend's place.
 
@@ -40,7 +43,7 @@ chain several in one go.
 **Sheet** → pick columns and rows, see how the page will look, then *Print or save as PDF*.
 The Android print dialog handles both a real printer and a PDF. Then cut them out.
 
-**Decrypt** → *Scan the card QR* → master password. The label travels inside the QR, so the
+**Decrypt** → *Scan the card QR* (or *Read QR from an image*) → master password. The label travels inside the QR, so the
 master password is all you type.
 
 **Fill without copying** → set PaperCript as the autofill service (the button under a
@@ -127,7 +130,9 @@ passphrase (77–90 bits) is what actually moves the needle.
   copy whatever the flag says. The decrypted password waits in memory for two minutes and only
   leaves the app when you tap its suggestion. Android shows the service the layout of the screen
   being filled; PaperCript only looks for password fields in it and keeps nothing.
-- No backups (`allowBackup=false`) and nothing written to disk.
+- No backups (`allowBackup=false`). The only file the app writes is the QR image you share,
+  which holds the same as the printed card: it sits in the app's cache, reachable only by the
+  app you share it with, and is deleted the next time you share one or start the app.
 - Derived keys are zeroed in memory as soon as they are used.
 - **Privacy policy inside the app**: a button at the bottom of the Encrypt tab shows it as text,
   in your language, so reading it needs no network. It is also in [PRIVACY](PRIVACY.md).
@@ -150,7 +155,7 @@ care, but run the full cycle with a throwaway password before trusting it with a
 
 ## Languages
 
-Eighteen languages, all 70 translatable strings complete in every one: **English** (default),
+Eighteen languages, all 87 translatable strings complete in every one: **English** (default),
 **Spanish, Catalan, Galician, Basque, French, German, Italian, Portuguese, Dutch, Polish,
 Russian, Ukrainian, Simplified Chinese, Japanese, Korean, Thai and Hindi**.
 
@@ -195,5 +200,5 @@ See [CONTRIBUTING](CONTRIBUTING.md). To report a security problem privately, see
 
 ## License
 
-[PolyForm Noncommercial 1.0.0](LICENSE): any noncommercial use is allowed; commercial use needs the author's permission. Versions up to 1.4 were released under the MIT licence. Third-party licences are
+Source code available under the [PolyForm Noncommercial 1.0.0](LICENSE) licence: any noncommercial use is allowed; commercial use needs the author's permission. Versions up to 1.4 were released under the MIT licence. Third-party licences are
 in [NOTICE](NOTICE).

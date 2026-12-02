@@ -7,6 +7,7 @@
 <li>Non salva nulla: né password, né password principale, né cronologia</li>
 <li>Niente screenshot (FLAG_SECURE), appunti sensibili cancellati automaticamente</li>
 <li>Generatore di password integrato</li>
+<li>QR della tessera come immagine: condividilo e rileggilo da una foto o da uno screenshot (solo etichetta e codice cifrato, mai la password)</li>
 <li>Codici QR letti con ZXing, senza librerie proprietarie</li>
 </ul>
 <p>Disponibile in italiano, inglese, spagnolo, catalano, galiziano, basco, portoghese, francese, tedesco, olandese, polacco, russo, ucraino, cinese, giapponese, coreano, thailandese e hindi.</p>

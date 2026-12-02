@@ -7,6 +7,7 @@
 <li>Nic nie zapisuje: ani haseł, ani hasła głównego, ani historii</li>
 <li>Bez zrzutów ekranu (FLAG_SECURE), schowek z danymi wrażliwymi czyszczony automatycznie</li>
 <li>Wbudowany generator haseł</li>
+<li>Kod QR karty jako obraz: udostępnij go i odczytaj ze zdjęcia lub zrzutu ekranu (tylko etykieta i zaszyfrowany kod, nigdy hasło)</li>
 <li>Kody QR odczytywane przez ZXing, bez bibliotek własnościowych</li>
 </ul>
 <p>Dostępna po polsku, angielsku, hiszpańsku, katalońsku, galicyjsku, baskijsku, portugalsku, francusku, niemiecku, włosku, niderlandzku, rosyjsku, ukraińsku, chińsku, japońsku, koreańsku, tajsku i w hindi.</p>

@@ -7,6 +7,7 @@
 <li>N'enregistre rien : ni mots de passe, ni mot de passe maître, ni historique</li>
 <li>Pas de captures d'écran (FLAG_SECURE), presse-papiers sensible effacé automatiquement</li>
 <li>Générateur de mots de passe intégré</li>
+<li>QR de la carte en image : partagez-le et relisez-le depuis une photo ou une capture d'écran (libellé et code chiffré uniquement, jamais le mot de passe)</li>
 <li>Codes QR lus avec ZXing, sans bibliothèques propriétaires</li>
 </ul>
 <p>Disponible en français, anglais, espagnol, catalan, galicien, basque, portugais, allemand, italien, néerlandais, polonais, russe, ukrainien, chinois, japonais, coréen, thaï et hindi.</p>

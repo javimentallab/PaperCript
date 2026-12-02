@@ -7,6 +7,7 @@
 <li>Non garda nada: nin contrasinais, nin o contrasinal mestre, nin historial</li>
 <li>Sen capturas de pantalla (FLAG_SECURE); o portapapeis con datos sensibles bórrase só</li>
 <li>Xerador de contrasinais incluído</li>
+<li>QR da tarxeta como imaxe: compárteo e leo dunha foto ou dunha captura de pantalla (só a etiqueta e o código cifrado, nunca o contrasinal)</li>
 <li>Códigos QR lidos con ZXing, sen bibliotecas propietarias</li>
 </ul>
 <p>Dispoñible en galego, castelán, inglés, catalán, éuscaro, portugués, francés, alemán, italiano, neerlandés, polaco, ruso, ucraíno, chinés, xaponés, coreano, tailandés e hindi.</p>

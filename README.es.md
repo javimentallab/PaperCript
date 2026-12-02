@@ -17,6 +17,10 @@ Cifras una contraseña con tu clave maestra, la app la convierte en una tarjeta 
 e imprimes una hoja A4 de tarjetas recortables. Para recuperar una contraseña, escaneas su QR y
 escribes la clave maestra.
 
+Una tarjeta también puede viajar como imagen: compartes su QR desde la app y lo vuelves a leer de
+una foto o una captura de pantalla. La imagen lleva lo mismo que la tarjeta impresa, nunca la
+contraseña.
+
 La gracia es que **perder el papel no te cuesta nada**: una tarjeta no vale nada sin la clave
 maestra. Guárdalas en un cajón, repártelas o deja una copia en casa de un amigo.
 
@@ -40,7 +44,7 @@ hoja y siguiente*. La clave maestra se conserva entre entradas para que puedas e
 El diálogo de impresión de Android sirve tanto para una impresora de verdad como para un PDF. Luego
 recórtalas.
 
-**Descifrar** → *Escanear el QR de la tarjeta* → clave maestra. La etiqueta viaja dentro del QR, así
+**Descifrar** → *Escanear el QR de la tarjeta* (o *Leer el QR de una imagen*) → clave maestra. La etiqueta viaja dentro del QR, así
 que solo tienes que escribir la clave maestra.
 
 **Rellenar sin copiar** → pon PaperCript como servicio de autorrellenado (el botón que sale bajo una
@@ -129,10 +133,13 @@ cambia las cosas.
   descifrada espera en memoria dos minutos y solo sale de la app cuando tocas su sugerencia.
   Android le enseña al servicio la estructura de la pantalla que se rellena; PaperCript solo busca
   en ella los campos de contraseña y no guarda nada.
-- Sin copias de seguridad (`allowBackup=false`) y sin escribir nada en disco.
+- Sin copias de seguridad (`allowBackup=false`). El único archivo que escribe la app es la imagen
+  del QR que compartes, que lleva lo mismo que la tarjeta impresa: queda en la caché de la app, solo
+  la puede leer la app con la que la compartes y se borra la próxima vez que compartes otra o abres
+  la app.
 - Las claves derivadas se ponen a cero en memoria en cuanto se usan.
 - **Política de privacidad dentro de la app**: un botón al final de la pestaña Cifrar la muestra como
-  texto, en tu idioma, así que leerla no necesita red. También está en [PRIVACY](PRIVACY.md), en inglés.
+  texto, en tu idioma, así que leerla no necesita red. También está en [PRIVACY](PRIVACY.es.md).
 
 **Lo que no cubre, y deberías saber:**
 
@@ -151,7 +158,7 @@ el ciclo completo con una contraseña de usar y tirar antes de confiarle una de 
 
 ## Idiomas
 
-Dieciocho idiomas, con las 70 cadenas traducibles completas en todos: **inglés** (el predeterminado),
+Dieciocho idiomas, con las 87 cadenas traducibles completas en todos: **inglés** (el predeterminado),
 **castellano, catalán, gallego, euskera, francés, alemán, italiano, portugués, neerlandés, polaco, ruso,
 ucraniano, chino simplificado, japonés, coreano, tailandés e hindi**.
 
@@ -195,5 +202,5 @@ Consulta [CONTRIBUTING](CONTRIBUTING.md), en inglés. Para avisar en privado de 
 
 ## Licencia
 
-[PolyForm Noncommercial 1.0.0](LICENSE): se permite cualquier uso no comercial; el uso comercial necesita permiso del autor. Las versiones hasta la 1.4 se publicaron con licencia MIT. Las licencias de terceros están en
+Código fuente disponible con la licencia [PolyForm Noncommercial 1.0.0](LICENSE): se permite cualquier uso no comercial; el uso comercial necesita permiso del autor. Las versiones hasta la 1.4 se publicaron con licencia MIT. Las licencias de terceros están en
 [NOTICE](NOTICE).

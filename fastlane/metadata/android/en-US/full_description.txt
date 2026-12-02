@@ -7,6 +7,7 @@
 <li>Stores nothing: no passwords, no master password, no history</li>
 <li>No screenshots (FLAG_SECURE), sensitive clipboard cleared automatically</li>
 <li>Built-in password generator</li>
+<li>Card QR as an image: share it, and read it back from a photo or a screenshot (label and encrypted code only, never the password)</li>
 <li>QR codes read with ZXing, no proprietary libraries</li>
 </ul>
 <p>Available in English, Spanish, Catalan, Galician, Basque, Portuguese, French, German, Italian, Dutch, Polish, Russian, Ukrainian, Chinese, Japanese, Korean, Thai and Hindi.</p>

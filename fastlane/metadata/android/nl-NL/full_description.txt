@@ -7,6 +7,7 @@
 <li>Bewaart niets: geen wachtwoorden, geen hoofdwachtwoord, geen geschiedenis</li>
 <li>Geen schermafbeeldingen (FLAG_SECURE), gevoelig klembord wordt vanzelf gewist</li>
 <li>Ingebouwde wachtwoordgenerator</li>
+<li>QR van de kaart als afbeelding: deel hem en lees hem terug uit een foto of screenshot (alleen het label en de versleutelde code, nooit het wachtwoord)</li>
 <li>QR-codes gelezen met ZXing, zonder propriëtaire bibliotheken</li>
 </ul>
 <p>Beschikbaar in het Nederlands, Engels, Spaans, Catalaans, Galicisch, Baskisch, Portugees, Frans, Duits, Italiaans, Pools, Russisch, Oekraïens, Chinees, Japans, Koreaans, Thai en Hindi.</p>

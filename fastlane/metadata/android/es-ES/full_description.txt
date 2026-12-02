@@ -7,6 +7,7 @@
 <li>No guarda nada: ni contraseñas, ni la contraseña maestra, ni historial</li>
 <li>Sin capturas de pantalla (FLAG_SECURE); el portapapeles con datos sensibles se borra solo</li>
 <li>Generador de contraseñas incluido</li>
+<li>QR de la tarjeta como imagen: compártelo y léelo de una foto o una captura de pantalla (solo la etiqueta y el código cifrado, nunca la contraseña)</li>
 <li>Códigos QR leídos con ZXing, sin bibliotecas propietarias</li>
 </ul>
 <p>Disponible en castellano, inglés, catalán, gallego, euskera, portugués, francés, alemán, italiano, neerlandés, polaco, ruso, ucraniano, chino, japonés, coreano, tailandés e hindi.</p>

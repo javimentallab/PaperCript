@@ -7,6 +7,7 @@
 <li>No desa res: ni contrasenyes, ni la contrasenya mestra, ni historial</li>
 <li>Sense captures de pantalla (FLAG_SECURE); el porta-retalls amb dades sensibles s'esborra sol</li>
 <li>Generador de contrasenyes inclòs</li>
+<li>QR de la targeta com a imatge: comparteix-lo i llegeix-lo d'una foto o d'una captura de pantalla (només l'etiqueta i el codi xifrat, mai la contrasenya)</li>
 <li>Codis QR llegits amb ZXing, sense biblioteques propietàries</li>
 </ul>
 <p>Disponible en català, castellà, anglès, gallec, basc, portuguès, francès, alemany, italià, neerlandès, polonès, rus, ucraïnès, xinès, japonès, coreà, tai i hindi.</p>

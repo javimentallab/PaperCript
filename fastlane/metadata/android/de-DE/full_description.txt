@@ -7,6 +7,7 @@
 <li>Speichert nichts: keine Passwörter, kein Master-Passwort, keinen Verlauf</li>
 <li>Keine Screenshots (FLAG_SECURE), sensible Zwischenablage wird automatisch geleert</li>
 <li>Eingebauter Passwortgenerator</li>
+<li>QR-Code der Karte als Bild: teilen und aus einem Foto oder Screenshot wieder einlesen (nur Bezeichnung und verschlüsselter Code, nie das Passwort)</li>
 <li>QR-Codes werden mit ZXing gelesen, ohne proprietäre Bibliotheken</li>
 </ul>
 <p>Verfügbar auf Deutsch, Englisch, Spanisch, Katalanisch, Galicisch, Baskisch, Portugiesisch, Französisch, Italienisch, Niederländisch, Polnisch, Russisch, Ukrainisch, Chinesisch, Japanisch, Koreanisch, Thai und Hindi.</p>

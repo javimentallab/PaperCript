@@ -7,6 +7,7 @@
 <li>Não guarda nada: nem senhas, nem a senha mestra, nem histórico</li>
 <li>Sem capturas de tela (FLAG_SECURE); a área de transferência com dados sensíveis é limpa sozinha</li>
 <li>Gerador de senhas incluído</li>
+<li>QR do cartão como imagem: compartilhe-o e leia-o de uma foto ou de uma captura de tela (só a etiqueta e o código cifrado, nunca a senha)</li>
 <li>Códigos QR lidos com ZXing, sem bibliotecas proprietárias</li>
 </ul>
 <p>Disponível em português, inglês, espanhol, catalão, galego, basco, francês, alemão, italiano, holandês, polonês, russo, ucraniano, chinês, japonês, coreano, tailandês e hindi.</p>

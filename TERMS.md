@@ -8,7 +8,7 @@
 
 **2. Purpose and licence.** These terms govern the use of the App distributed through Google Play. Purchasing the App grants the User a licence, for a one-off payment, to use it on the User's devices, to the extent permitted by Google Play. The source code of the App is distributed separately under the PolyForm Noncommercial 1.0.0 licence. Purchasing the App grants no rights over its source code. These terms apply only to the version distributed through Google Play.
 
-**3. User's responsibility for passwords.** Access to the User's passwords depends on the User's master password and on the cards the User prints. The master password cannot be recovered: if it is forgotten, or if a card holding the only copy of a password is lost, that password cannot be recovered by any means. Before discarding an original password, the User shall check that the corresponding card decrypts correctly.
+**3. User's responsibility for passwords and data.** Access to the User's passwords depends on the User's master password and on the cards the User prints. The master password cannot be recovered: if it is forgotten, or if a card holding the only copy of a password is lost, that password cannot be recovered by any means. Before discarding an original password, the User shall check that the corresponding card decrypts correctly. When the User shares the QR code of a card as an image, the card's label appears on it unencrypted, so the User shall avoid including in that label any information the User does not wish to disclose.
 
 **4. Lawful use.** The User undertakes to use the App solely for the User's own passwords and data, and in accordance with the applicable law, including the rules on encryption of the country in which the User is located.
 

@@ -10,25 +10,30 @@ PaperCript aplikazioa («Aplikazioa») Javier Comyn Pérezek («Hornitzailea») 
 
 ## 2. Aplikazioan ez da datu pertsonalik tratatzen
 
-Aplikazioak ez du Erabiltzailearen datu pertsonalik biltzen ezta tratatzen ere. Aplikazioak ez du erabiltzaile-konturik, publizitaterik, analisi-tresnarik ezta akatsen berri emateko sistemarik ere, eta ez du Interneterako sarbide-baimenik; beraz, ezin die daturik igorri hirugarrenei. Hornitzaileak tratatzen dituen datu pertsonal bakarrak Aplikazioaren erosketari dagozkionak dira, 7. atalean deskribatuak.
+Aplikazioak ez du Erabiltzailearen datu pertsonalik biltzen ezta tratatzen ere. Aplikazioak ez du erabiltzaile-konturik, publizitaterik, analisi-tresnarik ezta akatsen berri emateko sistemarik ere, eta ez du Interneterako sarbide-baimenik; beraz, ezin die daturik igorri hirugarrenei. Hornitzaileak tratatzen dituen datu pertsonal bakarrak Aplikazioaren erosketari dagozkionak dira, 8. atalean deskribatuak.
 
 ## 3. Baimenak
 
 - **Kamera:** txartel baten QR kodea eskaneatzeko soilik erabiltzen da, hura deszifratzeko. Irudiak gailuan bertan aztertzen dira, ez dira gordetzen ezta igortzen ere, eta inork ez du haietarako sarbiderik.
+- **Erabiltzaileak aukeratutako irudiak:** Irakurri QRa irudi batetik funtzioak ez du baimenik behar. Erabiltzaileak Androiden hautatzailearen bidez aukeratzen du irudia, eta Aplikazioak irudi hori soilik atzitzen du. Irudia gailuan bertan aztertzen da, ez da gordetzen ezta igortzen ere, eta inork ez du hartarako sarbiderik.
 
 ## 4. Gailuan gordetako datuak
 
-Aplikazioak ez du daturik gordetzen gailuan. Pasahitzak, pasahitz nagusia eta Erabiltzaileak prestatutako txartelak gailuaren memorian soilik gordetzen dira, eta Aplikazioa ixtean ezabatzen dira. Aplikazioaren babeskopia desgaituta dago eta ez da gaituko.
+Aplikazioak ez du daturik modu iraunkorrean gordetzen gailuan. Pasahitzak, pasahitz nagusia eta Erabiltzaileak prestatutako txartelak gailuaren memorian soilik gordetzen dira, eta Aplikazioa ixtean ezabatzen dira. Salbuespen bakar gisa, Erabiltzaileak QR kode bat irudi gisa partekatzen duenean, fitxategia, txartelaren etiketa zifratu gabe eta pasahitz zifratua dituena, Aplikazioaren cache-memorian gordetzen da, eta Erabiltzaileak beste irudi bat partekatzen duenean edo Aplikazioa berriro abiarazten denean ezabatzen da, Android sistemak lehenago ezabatu ahal izateari kalterik egin gabe. Zifratu gabeko pasahitza eta pasahitz nagusia ez dira inola ere irudian sartzen, ezta gordetzen ere. Aplikazioaren babeskopia desgaituta dago eta ez da gaituko.
 
 ## 5. Inprimatzea
 
 Erabiltzaileak orri bat inprimatzen duenean, orri hori Androiden inprimatze-sistemari eta Erabiltzaileak aukeratutako inprimatze-zerbitzuari ematen zaie, adibidez inprimagailuaren osagarriari edo «Gorde PDF gisa» aukerari. Orriaren ondorengo tratamendu oro zerbitzu horren araberakoa da.
 
-## 6. Arbela
+## 6. QR kodeak partekatzea
+
+Erabiltzaileak Partekatu QRa irudi gisa funtzioa erabiltzen badu, irudia Androiden partekatze-menuari eta Erabiltzaileak aukeratutako aplikazioari edo zerbitzuari ematen zaie. Irudiaren ondorengo tratamendu oro aplikazio edo zerbitzu horren mende dago, haren baldintza propioen arabera.
+
+## 7. Arbela
 
 Erabiltzaileak Kopiatu funtzioa erabiltzen badu, balioa Androiden arbelera transferitzen da. Aplikazioak epe labur baten buruan ezabatzen du, edo Erabiltzailea Aplikaziora itzultzen denean, Androidek ez baitie aplikazioei arbela atzeko planoan atzitzen uzten. Ordura arte, Erabiltzaileak baimendutako beste aplikazio batzuek atzi dezakete.
 
-## 7. Erosketa-datuak
+## 8. Erosketa-datuak
 
 Aplikazioa Google Play bidez erosten da, eta hark kudeatzen du ordainketa, bere baldintzen eta pribatutasun-politikaren arabera. Hornitzaileak ez ditu jasotzen Erabiltzailearen ordainketa-datuak. Eskaera bakoitzerako, Googlek datu mugatuak ematen dizkio Hornitzaileari, hala nola eskaera-zenbakia, data, zenbatekoa eta eroslearen herrialdea.
 
@@ -39,10 +44,10 @@ Europako Parlamentuaren eta Kontseiluaren 2016ko apirilaren 27ko 2016/679 (EB) E
 - **Kontserbazio-epea:** zerga-legeriak eskatzen duen epea; oro har, lau urte (Espainiako Zergei buruzko Lege Orokorraren 66. artikulua). Epe hori igarotakoan, datuak ezabatu egiten dira.
 - **Hartzaileak:** datuak ez zaizkie hirugarrenei jakinarazten, legeak hala eskatzen duenean izan ezik.
 
-## 8. Erabiltzailearen eskubideak
+## 9. Erabiltzailearen eskubideak
 
 Erabiltzaileak datuak eskuratzeko, zuzentzeko, ezabatzeko, tratamendua mugatzeko, aurka egiteko eta eramangarritasunerako eskubideak erabil ditzake, Datuak Babesteko Erregelamendu Orokorraren 15. artikulutik 22. artikulura bitartekoen arabera, Hornitzailearengana jota jotacomyn@gmail.com helbidean. Erabiltzaileak, halaber, erreklamazioa aurkez dezake Datuak Babesteko Espainiako Agentzian (www.aepd.es).
 
-## 9. Harremanetarako
+## 10. Harremanetarako
 
 Politika honi buruzko kontsultak Hornitzaileari bidal dakizkioke jotacomyn@gmail.com helbidera, edo gai bat irekiz https://github.com/javimentallab/PaperCript/issues helbidean.

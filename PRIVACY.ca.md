@@ -10,25 +10,30 @@ L'aplicació PaperCript (l'«Aplicació») és publicada a Google Play per Javie
 
 ## 2. Absència de tractament de dades personals a l'Aplicació
 
-L'Aplicació no recull ni tracta cap dada personal de l'Usuari. L'Aplicació no disposa de comptes d'usuari, publicitat, eines d'analítica ni sistemes d'informe d'errors, i no té el permís d'accés a Internet, de manera que no pot transmetre dades a tercers. Les úniques dades personals que tracta el Prestador són les relatives a la compra de l'Aplicació, descrites a l'apartat 7.
+L'Aplicació no recull ni tracta cap dada personal de l'Usuari. L'Aplicació no disposa de comptes d'usuari, publicitat, eines d'analítica ni sistemes d'informe d'errors, i no té el permís d'accés a Internet, de manera que no pot transmetre dades a tercers. Les úniques dades personals que tracta el Prestador són les relatives a la compra de l'Aplicació, descrites a l'apartat 8.
 
 ## 3. Permisos
 
 - **Càmera:** s'utilitza únicament per escanejar el codi QR d'una targeta a fi de desxifrar-la. Les imatges s'analitzen al mateix dispositiu, no s'emmagatzemen ni es transmeten, i cap persona no hi té accés.
+- **Imatges triades per l'Usuari:** la funció Llegeix el QR d'una imatge no requereix cap permís. L'Usuari tria la imatge mitjançant el selector d'Android, i l'Aplicació només accedeix a aquesta imatge. La imatge s'analitza al mateix dispositiu, no s'emmagatzema ni es transmet, i cap persona no hi té accés.
 
 ## 4. Dades emmagatzemades al dispositiu
 
-L'Aplicació no emmagatzema cap dada al dispositiu. Les contrasenyes, la clau mestra i les targetes preparades per l'Usuari es conserven únicament a la memòria del dispositiu i s'eliminen en tancar l'Aplicació. La còpia de seguretat de l'Aplicació està desactivada i no s'activarà.
+L'Aplicació no emmagatzema de manera permanent cap dada al dispositiu. Les contrasenyes, la clau mestra i les targetes preparades per l'Usuari es conserven únicament a la memòria del dispositiu i s'eliminen en tancar l'Aplicació. Com a única excepció, quan l'Usuari comparteix un codi QR com a imatge, el fitxer, que conté l'etiqueta de la targeta sense xifrar i la contrasenya xifrada, es desa a la memòria cau de l'Aplicació i s'elimina quan l'Usuari comparteix una altra imatge o quan l'Aplicació s'inicia de nou, sense perjudici que el sistema Android el pugui eliminar abans. La contrasenya sense xifrar i la clau mestra no s'inclouen a la imatge ni s'emmagatzemen en cap cas. La còpia de seguretat de l'Aplicació està desactivada i no s'activarà.
 
 ## 5. Impressió
 
 Quan l'Usuari imprimeix un full, aquest es lliura al sistema d'impressió d'Android i al servei d'impressió triat per l'Usuari, per exemple el connector de la impressora o «Desa com a PDF». Qualsevol tractament posterior del full depèn d'aquest servei.
 
-## 6. Porta-retalls
+## 6. Compartir codis QR
+
+Si l'Usuari utilitza la funció Comparteix el QR com a imatge, la imatge es lliura al menú de compartir d'Android i a l'aplicació o el servei triat per l'Usuari. Qualsevol tractament posterior de la imatge depèn d'aquesta aplicació o d'aquest servei, d'acord amb les seves pròpies condicions.
+
+## 7. Porta-retalls
 
 Si l'Usuari utilitza la funció Copia, el valor es transfereix al porta-retalls d'Android. L'Aplicació l'esborra al cap d'un breu període o quan l'Usuari torna a l'Aplicació, atès que Android no permet que les aplicacions accedeixin al porta-retalls en segon pla. Fins aleshores, hi poden accedir altres aplicacions autoritzades per l'Usuari.
 
-## 7. Dades de compra
+## 8. Dades de compra
 
 L'Aplicació s'adquireix a través de Google Play, que gestiona el pagament d'acord amb les seves pròpies condicions i la seva política de privadesa. El Prestador no rep les dades de pagament de l'Usuari. Per a cada comanda, Google facilita al Prestador dades limitades, com ara el número de comanda, la data, l'import i el país del comprador.
 
@@ -39,10 +44,10 @@ D'acord amb el que exigeix l'article 13 del Reglament (UE) 2016/679 del Parlamen
 - **Termini de conservació:** el termini exigit per la normativa tributària; amb caràcter general, quatre anys (article 66 de la Llei general tributària espanyola). Transcorregut aquest termini, les dades se suprimeixen.
 - **Destinataris:** les dades no es comuniquen a tercers, excepte quan ho exigeixi la llei.
 
-## 8. Drets de l'Usuari
+## 9. Drets de l'Usuari
 
 L'Usuari pot exercir els drets d'accés, rectificació, supressió, limitació del tractament, oposició i portabilitat, d'acord amb els articles 15 a 22 del Reglament general de protecció de dades, adreçant-se al Prestador a jotacomyn@gmail.com. L'Usuari també pot presentar una reclamació davant l'Agència Espanyola de Protecció de Dades (www.aepd.es).
 
-## 9. Contacte
+## 10. Contacte
 
 Les consultes sobre aquesta política es poden adreçar al Prestador a jotacomyn@gmail.com o obrint una incidència a https://github.com/javimentallab/PaperCript/issues.

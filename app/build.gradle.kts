@@ -14,8 +14,8 @@ android {
         applicationId = "com.javimetallab.papercript"
         minSdk = 26
         targetSdk = 36
-        versionCode = 12
-        versionName = "1.5.1"
+        versionCode = 13
+        versionName = "1.5.2"
     }
 
     // The release key lives outside the repo; keystore.properties (gitignored)

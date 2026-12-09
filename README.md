@@ -200,5 +200,5 @@ See [CONTRIBUTING](CONTRIBUTING.md). To report a security problem privately, see
 
 ## License
 
-Source code available under the [MIT](LICENSE) licence. Third-party licences are
+Source code available under the [PolyForm Noncommercial 1.0.0](LICENSE) licence: any noncommercial use is allowed; commercial use needs the author's permission. Versions up to 1.4, and version 1.5.1, were released under the MIT licence. Third-party licences are
 in [NOTICE](NOTICE).

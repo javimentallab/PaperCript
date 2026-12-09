@@ -202,5 +202,5 @@ Consulta [CONTRIBUTING](CONTRIBUTING.md), en inglés. Para avisar en privado de 
 
 ## Licencia
 
-Código fuente disponible con la licencia [PolyForm Noncommercial 1.0.0](LICENSE): se permite cualquier uso no comercial; el uso comercial necesita permiso del autor. Las versiones hasta la 1.4 se publicaron con licencia MIT. Las licencias de terceros están en
+Código fuente disponible con la licencia [MIT](LICENSE). Las licencias de terceros están en
 [NOTICE](NOTICE).

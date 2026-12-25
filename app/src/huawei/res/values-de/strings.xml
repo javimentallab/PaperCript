@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ads_offer_title">Werbung in dieser App</string>
+    <string name="ads_offer_text">Diese App ist kostenlos, weil sie beim Öffnen eine Werbeanzeige zeigt. Wenn du möchtest, kannst du sie mit einer einmaligen Zahlung entfernen.</string>
+    <string name="ads_offer_continue">Mit Werbung fortfahren</string>
+    <string name="ads_consent_text">Diese App ist kostenlos, weil sie beim Öffnen eine Werbeanzeige zeigt. Die Werbung kommt von Huawei und den unten genannten Unternehmen, die dafür die Werbe-ID deines Handys verwenden. Entscheide, ob sie zur Auswahl auch deine Interessen verwenden dürfen. Du kannst deine Antwort jederzeit in der App ändern.</string>
+    <string name="ads_personalised">Personalisierte Werbung</string>
+    <string name="ads_not_personalised">Nicht personalisierte Werbung</string>
+</resources>

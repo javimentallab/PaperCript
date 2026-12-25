@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ads_offer_title">Advertenties in deze app</string>
+    <string name="ads_offer_text">Deze app is gratis omdat er bij het openen een advertentie verschijnt. Als je wilt, kun je die met een eenmalige betaling verwijderen.</string>
+    <string name="ads_offer_continue">Doorgaan met advertenties</string>
+    <string name="ads_consent_text">Deze app is gratis omdat er bij het openen een advertentie verschijnt. De advertenties komen van Huawei en de bedrijven in deze lijst, die daarvoor de advertentie-ID van je telefoon gebruiken. Kies of ze ook je interesses mogen gebruiken om ze te selecteren. Je kunt je antwoord altijd wijzigen in de app.</string>
+    <string name="ads_personalised">Gepersonaliseerde advertenties</string>
+    <string name="ads_not_personalised">Niet-gepersonaliseerde advertenties</string>
+</resources>

@@ -9,6 +9,13 @@ camerax = "1.4.1"
 zxing = "3.5.3"
 bouncycastle = "1.85.2"
 accompanistPermissions = "0.36.0"
+admob = "24.8.0"
+ump = "4.0.0"
+playBilling = "8.3.0"
+onestoreIap = "21.04.00"
+petalAds = "13.4.92.300"
+petalConsent = "3.4.92.300"
+huaweiIap = "6.16.6.306"
 
 [libraries]
 androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
@@ -23,6 +30,16 @@ androidx-ui-tooling = { group = "androidx.compose.ui", name = "ui-tooling" }
 androidx-ui-tooling-preview = { group = "androidx.compose.ui", name = "ui-tooling-preview" }
 androidx-material3 = { group = "androidx.compose.material3", name = "material3" }
 androidx-material-icons-extended = { group = "androidx.compose.material", name = "material-icons-extended" }
+
+admob = { group = "com.google.android.gms", name = "play-services-ads", version.ref = "admob" }
+androidx-fragment = { group = "androidx.fragment", name = "fragment", version = "1.8.5" }
+ump = { group = "com.google.android.ump", name = "user-messaging-platform", version.ref = "ump" }
+play-billing = { group = "com.android.billingclient", name = "billing", version.ref = "playBilling" }
+guava = { group = "com.google.guava", name = "guava", version = "31.1-android" }
+onestore-iap = { group = "com.onestorecorp.sdk", name = "sdk-iap", version.ref = "onestoreIap" }
+petal-ads = { group = "com.huawei.hms", name = "ads-lite", version.ref = "petalAds" }
+petal-consent = { group = "com.huawei.hms", name = "ads-consent", version.ref = "petalConsent" }
+huawei-iap = { group = "com.huawei.hms", name = "iap", version.ref = "huaweiIap" }
 
 camera-core = { group = "androidx.camera", name = "camera-core", version.ref = "camerax" }
 camera-camera2 = { group = "androidx.camera", name = "camera-camera2", version.ref = "camerax" }

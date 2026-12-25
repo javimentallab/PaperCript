@@ -31,6 +31,8 @@ only storage.
 - **APK** from the [latest release](https://github.com/javimentallab/PaperCript/releases/latest).
 - **[F-Droid](https://f-droid.org/packages/com.javimetallab.papercript/)** has the versions released under the MIT licence. F-Droid only accepts
   free software, so it will not get the later ones.
+- **Google Play, Huawei AppGallery and ONE store** have a free version that shows an ad when you open it.
+  A one-off payment of € 0.99 removes the ad for good. The versions on GitHub and F-Droid have no ads or purchases.
 
 ---
 
@@ -116,11 +118,15 @@ passphrase (77–90 bits) is what actually moves the needle.
 
 **What the app does:**
 
-- **No network permission.** The APK declares only `CAMERA`, and `INTERNET` is explicitly
+- **No network permission** in the version on GitHub and F-Droid. The APK declares only `CAMERA`, and `INTERNET` is explicitly
   stripped with `tools:node="remove"`. Without it the kernel will not let the app open a
   socket — that is not a promise, it is an inability.
-- **Only open-source libraries.** QR codes are read with [ZXing](https://github.com/zxing/zxing);
-  there are no Google Play Services or other proprietary libraries.
+- **Only open-source libraries**, also in that version. QR codes are read with
+  [ZXing](https://github.com/zxing/zxing); there are no Google Play Services or other proprietary libraries.
+- **The app-store version is different.** It has network access, for the ad and for the purchase that
+  removes it, and it carries the proprietary libraries of Google, Huawei or ONE store that do both. They
+  keep some data on the phone, such as your choice about ads. Passwords, the master password and the
+  cards never go to them, and no ad is shown while autofilling.
 - `FLAG_SECURE`: no screenshots, no recents thumbnail, no screen recording.
 - The clipboard is flagged as sensitive and cleared 45 s after copying **or when you return
   to the app**, whichever happens while it is in the foreground. There is also a button to
@@ -130,7 +136,7 @@ passphrase (77–90 bits) is what actually moves the needle.
   copy whatever the flag says. The decrypted password waits in memory for two minutes and only
   leaves the app when you tap its suggestion. Android shows the service the layout of the screen
   being filled; PaperCript only looks for password fields in it and keeps nothing.
-- No backups (`allowBackup=false`). The only file the app writes is the QR image you share,
+- No backups (`allowBackup=false`). Of your data, the only file the app writes is the QR image you share,
   which holds the same as the printed card: it sits in the app's cache, reachable only by the
   app you share it with, and is deleted the next time you share one or start the app.
 - Derived keys are zeroed in memory as soon as they are used.
@@ -186,13 +192,15 @@ sentence.
 ## Building
 
 ```
-./gradlew testDebugUnitTest assembleDebug
+./gradlew testLibreDebugUnitTest assembleLibreDebug
 ```
 
-The APK lands in `app/build/outputs/apk/debug/`. For real use, build a signed release with
+`libre` is the version on GitHub, without ads or purchases. `play`, `onestore` and `huawei` are the ones for the app stores.
+
+The APK lands in `app/build/outputs/apk/libre/debug/`. For real use, build a signed release with
 your own keystore.
 
-Requires JDK 21 and Android SDK 36. No runtime network dependencies.
+Requires JDK 21 and Android SDK 36. The `libre` version has no runtime network dependencies.
 
 ## Contributing
 

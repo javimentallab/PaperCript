@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<lint>
+    <!-- Huawei's ads library knows how to post notifications. This app does not ask for the
+         permission, so it cannot. Any other use would still be reported. -->
+    <issue id="NotificationPermission">
+        <ignore regexp="com\.huawei\.hms\.ads" />
+    </issue>
+</lint>

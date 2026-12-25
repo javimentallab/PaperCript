@@ -243,6 +243,7 @@ fun EncryptScreen(
             )
         }
 
+        RemoveAds()
         PrivacyPolicy()
     }
 }

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ads_offer_title">Publicité dans cette appli</string>
+    <string name="ads_offer_text">Cette appli est gratuite parce qu’elle affiche une publicité à l’ouverture. Si vous préférez, vous pouvez la supprimer avec un paiement unique.</string>
+    <string name="ads_offer_continue">Continuer avec les pubs</string>
+    <string name="ads_consent_text">Cette appli est gratuite parce qu’elle affiche une publicité à l’ouverture. Les publicités sont diffusées par Huawei et les entreprises de cette liste, qui utilisent pour cela l’identifiant publicitaire de votre téléphone. Choisissez si elles peuvent aussi utiliser vos centres d’intérêt pour les sélectionner. Vous pouvez changer votre réponse à tout moment dans l’appli.</string>
+    <string name="ads_personalised">Publicités personnalisées</string>
+    <string name="ads_not_personalised">Publicités non personnalisées</string>
+</resources>

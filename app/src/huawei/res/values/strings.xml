@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ads_offer_title">Ads in this app</string>
+    <string name="ads_offer_text">This app is free because it shows an ad when you open it. If you prefer, you can remove it with a single payment.</string>
+    <string name="ads_offer_continue">Continue with ads</string>
+    <string name="ads_consent_text">This app is free because it shows an ad when you open it. Huawei and the companies listed below serve the ads, and for that they use your phone\'s advertising identifier. Choose whether they can also use your interests to pick them. You can change your answer at any time in the app.</string>
+    <string name="ads_personalised">Personalised ads</string>
+    <string name="ads_not_personalised">Non-personalised ads</string>
+</resources>

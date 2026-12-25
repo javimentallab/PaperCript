@@ -23,3 +23,6 @@ settings-gradle.lockfile
 
 # Ruta y claves de la firma de release
 keystore.properties
+
+# AdMob ids of the builds for the stores
+ads.properties

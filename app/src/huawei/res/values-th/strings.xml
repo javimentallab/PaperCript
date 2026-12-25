@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ads_offer_title">โฆษณาในแอปนี้</string>
+    <string name="ads_offer_text">แอปนี้ใช้ฟรีเพราะจะแสดงโฆษณาเมื่อเปิดแอป หากต้องการ คุณลบโฆษณาได้ด้วยการชำระเงินครั้งเดียว</string>
+    <string name="ads_offer_continue">ใช้ต่อแบบมีโฆษณา</string>
+    <string name="ads_consent_text">แอปนี้ใช้ฟรีเพราะจะแสดงโฆษณาเมื่อเปิดแอป โฆษณามาจาก Huawei และบริษัทในรายการด้านล่าง ซึ่งใช้ตัวระบุโฆษณาของโทรศัพท์คุณเพื่อการนี้ เลือกว่าจะให้ใช้ความสนใจของคุณในการเลือกโฆษณาด้วยหรือไม่ คุณเปลี่ยนคำตอบได้ทุกเมื่อในแอป</string>
+    <string name="ads_personalised">โฆษณาที่ปรับตามความสนใจ</string>
+    <string name="ads_not_personalised">โฆษณาที่ไม่ปรับตามความสนใจ</string>
+</resources>

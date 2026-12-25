@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ads_offer_title">Anuncios nesta app</string>
+    <string name="ads_offer_text">Esta app é de balde porque mostra un anuncio ao abrila. Se o prefires, podes quitalo cun pagamento único.</string>
+    <string name="ads_offer_continue">Seguir con anuncios</string>
+    <string name="ads_consent_text">Esta app é de balde porque mostra un anuncio ao abrila. Os anuncios póñenos Huawei e as empresas desta lista, e para iso usan o identificador de publicidade do teu móbil. Escolle se ademais poden usar os teus intereses para elixilos. Podes cambiar a resposta cando queiras na app.</string>
+    <string name="ads_personalised">Anuncios personalizados</string>
+    <string name="ads_not_personalised">Anuncios sen personalizar</string>
+</resources>

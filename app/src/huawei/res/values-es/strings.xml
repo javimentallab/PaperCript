@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ads_offer_title">Anuncios en esta app</string>
+    <string name="ads_offer_text">Esta app es gratis porque enseña un anuncio al abrirla. Si lo prefieres, puedes quitarlo con un pago único.</string>
+    <string name="ads_offer_continue">Seguir con anuncios</string>
+    <string name="ads_consent_text">Esta app es gratis porque enseña un anuncio al abrirla. Los anuncios los ponen Huawei y las empresas de esta lista, y para eso usan el identificador de publicidad de tu móvil. Elige si además pueden usar tus intereses para escogerlos. Puedes cambiar la respuesta cuando quieras en la app.</string>
+    <string name="ads_personalised">Anuncios personalizados</string>
+    <string name="ads_not_personalised">Anuncios sin personalizar</string>
+</resources>

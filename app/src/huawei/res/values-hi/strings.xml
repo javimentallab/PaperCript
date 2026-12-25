@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ads_offer_title">इस ऐप में विज्ञापन</string>
+    <string name="ads_offer_text">यह ऐप मुफ़्त है क्योंकि इसे खोलने पर एक विज्ञापन दिखता है। आप चाहें तो एक बार भुगतान करके इसे हटा सकते हैं।</string>
+    <string name="ads_offer_continue">विज्ञापनों के साथ जारी रखें</string>
+    <string name="ads_consent_text">यह ऐप मुफ़्त है क्योंकि इसे खोलने पर एक विज्ञापन दिखता है। विज्ञापन Huawei और नीचे दी गई कंपनियाँ दिखाती हैं, और इसके लिए वे आपके फ़ोन के विज्ञापन पहचानकर्ता का उपयोग करती हैं। चुनें कि क्या वे विज्ञापन चुनने के लिए आपकी रुचियों का भी उपयोग कर सकती हैं। आप ऐप में कभी भी अपना जवाब बदल सकते हैं।</string>
+    <string name="ads_personalised">वैयक्तिकृत विज्ञापन</string>
+    <string name="ads_not_personalised">गैर-वैयक्तिकृत विज्ञापन</string>
+</resources>

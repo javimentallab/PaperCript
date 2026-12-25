@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ads_offer_title">本应用中的广告</string>
+    <string name="ads_offer_text">本应用免费，因为打开时会显示一则广告。如果您愿意，可以一次性付费将其移除。</string>
+    <string name="ads_offer_continue">继续使用（含广告）</string>
+    <string name="ads_consent_text">本应用免费，因为打开时会显示一则广告。广告由华为和下列公司提供，它们会为此使用您手机的广告标识符。请选择是否允许它们同时根据您的兴趣来挑选广告。您可以随时在应用中更改选择。</string>
+    <string name="ads_personalised">个性化广告</string>
+    <string name="ads_not_personalised">非个性化广告</string>
+</resources>

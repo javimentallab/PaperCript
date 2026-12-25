@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ads_offer_title">このアプリの広告</string>
+    <string name="ads_offer_text">このアプリは、起動時に広告を表示することで無料で提供しています。ご希望の場合は、一度のお支払いで広告を削除できます。</string>
+    <string name="ads_offer_continue">広告ありで続ける</string>
+    <string name="ads_consent_text">このアプリは、起動時に広告を表示することで無料で提供しています。広告は Huawei と下記の企業が配信し、そのためにお使いのスマートフォンの広告識別子を使用します。広告を選ぶために、あなたの興味や関心も使用してよいかどうかを選択してください。回答はアプリ内でいつでも変更できます。</string>
+    <string name="ads_personalised">パーソナライズされた広告</string>
+    <string name="ads_not_personalised">パーソナライズされていない広告</string>
+</resources>

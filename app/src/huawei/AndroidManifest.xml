@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- The ads library asks for these to install what it advertises and to see which apps the
+         user has. An ad can be shown without either. -->
+    <uses-permission android:name="android.permission.QUERY_ALL_PACKAGES" tools:node="remove"
+        tools:ignore="QueryAllPackagesPermission" />
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" tools:node="remove" />
+    <uses-permission android:name="com.hihonor.permission.MANAGE_FOLD_SCREEN" tools:node="remove" />
+    <uses-permission android:name="com.hihonor.permission.MANAGE_FOLD_SCREEN_PRIVILEGED" tools:node="remove" />
+
+    <application>
+        <!-- Both come from app/build.gradle.kts. -->
+        <meta-data
+            android:name="com.huawei.hms.client.appid"
+            android:value="appid=${huaweiAppId}" />
+        <meta-data
+            android:name="com.javimetallab.shop.IAP_KEY"
+            android:value="${huaweiIapKey}" />
+    </application>
+</manifest>

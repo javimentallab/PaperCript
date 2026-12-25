@@ -160,8 +160,8 @@ fun ResultCard(
 }
 
 /**
- * The privacy policy, as text: the app has no Internet permission, and a policy is the last thing
- * that should change that. Keep it in step with PRIVACY.md.
+ * The privacy policy, as text: the "libre" build has no Internet permission, and a policy is the
+ * last thing that should change that. Keep it in step with PRIVACY.md.
  */
 @Composable
 fun PrivacyPolicy(modifier: Modifier = Modifier) {

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ads_offer_title">Anuncis en aquesta app</string>
+    <string name="ads_offer_text">Aquesta app és gratuïta perquè mostra un anunci en obrir-la. Si ho prefereixes, el pots treure amb un pagament únic.</string>
+    <string name="ads_offer_continue">Continuar amb anuncis</string>
+    <string name="ads_consent_text">Aquesta app és gratuïta perquè mostra un anunci en obrir-la. Els anuncis els posen Huawei i les empreses d’aquesta llista, i per fer-ho utilitzen l’identificador de publicitat del teu mòbil. Tria si a més poden utilitzar els teus interessos per escollir-los. Pots canviar la resposta quan vulguis a l’app.</string>
+    <string name="ads_personalised">Anuncis personalitzats</string>
+    <string name="ads_not_personalised">Anuncis sense personalitzar</string>
+</resources>

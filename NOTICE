@@ -19,9 +19,10 @@ tribunal.
 
 Third-party software in the APK
 -------------------------------
-The release APK contains the libraries below, each under its own licence. The list is
-the release runtime classpath. R8 removes unused code, so not every
-class of these libraries ends up in the APK.
+Every version of the app contains the libraries below, each under its own licence. The
+list is the runtime classpath of the version on GitHub (libreRelease). The versions in the
+app stores add the ones in "Only in the app-store versions". R8 removes unused code, so
+not every class of these libraries ends up in the APK.
 
 Apache License 2.0 (https://www.apache.org/licenses/LICENSE-2.0)
 
@@ -123,6 +124,86 @@ BSD 3-Clause License
   THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
   (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
   OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+Only in the app-store versions
+------------------------------
+The versions in Google Play, Huawei AppGallery and ONE store show ads and sell their removal.
+They add the libraries below. The version on GitHub has none of them.
+
+Google Play and ONE store, Android Software Development Kit License
+(https://developer.android.com/studio/terms.html)
+
+  Google Mobile Ads SDK (play-services-ads), User Messaging Platform
+  (user-messaging-platform) and the Google Play services libraries they need
+  https://developers.google.com/admob/android
+
+  Google Play Billing Library (billing), only in Google Play
+  https://developer.android.com/google/play/billing
+
+  These libraries contain other open-source software. Its notices are in the file
+  third_party_licenses.txt inside each library, published at https://maven.google.com
+
+ONE store, ONEstore SDK End User License Agreement
+(https://m.onestore.co.kr/common/license/ONESTORE_SDK_TERMS.html)
+
+  ONE store SDK (sdk-iap, sdk-auth, sdk-base)
+
+Huawei AppGallery, under Huawei's agreements for developers
+(https://developer.huawei.com/consumer/en/doc/start/agreement-0000001052728169)
+
+  Petal Ads (ads-lite, ads-consent), In-App Purchases (iap) and the HMS Core and
+  AppGallery Connect libraries they need
+
+Google Play and ONE store, Apache License 2.0
+
+  AndroidX, Copyright The Android Open Source Project
+  https://developer.android.com/jetpack/androidx
+    browser, datastore, privacysandbox-ads, room, sqlite, webkit, work
+
+  Guava (guava, failureaccess), Copyright The Guava Authors
+  https://github.com/google/guava
+
+  Error Prone Annotations, Copyright The Error Prone Authors
+  https://github.com/google/error-prone
+
+  J2ObjC Annotations, Copyright Google LLC
+  https://github.com/google/j2objc
+
+  JSR-305 annotations (jsr305), from the FindBugs project
+  https://github.com/findbugsproject/findbugs
+
+Google Play, Apache License 2.0
+
+  Google Data Transport (transport-api, transport-runtime, transport-backend-cct) and
+  Firebase Encoders, Copyright Google LLC
+  https://github.com/firebase/firebase-android-sdk
+
+  javax.inject, Copyright The JSR-330 Expert Group
+  https://github.com/javax-inject/javax-inject
+
+Google Play and ONE store, MIT License
+
+  Checker Framework qualifiers
+  Copyright 2004-present by the Checker Framework developers
+  https://github.com/typetools/checker-framework
+
+  Permission is hereby granted, free of charge, to any person obtaining a copy
+  of this software and associated documentation files (the "Software"), to deal
+  in the Software without restriction, including without limitation the rights
+  to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+  copies of the Software, and to permit persons to whom the Software is
+  furnished to do so, subject to the following conditions:
+
+  The above copyright notice and this permission notice shall be included in
+  all copies or substantial portions of the Software.
+
+  THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+  IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+  FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+  AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+  LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+  OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+  THE SOFTWARE.
 
 Not in the APK
 --------------

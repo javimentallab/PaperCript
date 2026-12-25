@@ -17,8 +17,9 @@ import java.util.Locale
  * Each card carries the label, the QR and the code in small print. That text is
  * the only rescue path if a QR ends up damaged: it gets typed back in the app.
  *
- * The HTML is self-contained, with the QR codes embedded as data URIs: the app
- * has no network permission, so the WebView could not load anything external.
+ * The HTML is self-contained, with the QR codes embedded as data URIs: it must
+ * never point at anything external. The "libre" build has no network permission,
+ * so there it could not load; the builds for the stores do have it.
  */
 object SheetHtml {
 

@@ -1,6 +1,7 @@
 package com.javimetallab.papercript
 
 import android.Manifest
+import android.content.Intent
 import android.content.pm.PackageManager
 import android.os.Bundle
 import android.view.WindowManager
@@ -35,6 +36,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.core.content.ContextCompat
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.lifecycleScope
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.javimetallab.papercript.qr.QrImageFiles
@@ -45,8 +47,10 @@ import com.javimetallab.papercript.sheet.SheetEntry
 import com.javimetallab.papercript.sheet.SheetViewModel
 import com.javimetallab.papercript.ui.DecryptScreen
 import com.javimetallab.papercript.ui.EncryptScreen
+import com.javimetallab.papercript.ui.OpeningScreen
 import com.javimetallab.papercript.ui.PaperCriptTheme
 import com.javimetallab.papercript.ui.SheetScreen
+import com.javimetallab.shop.shop
 
 class MainActivity : ComponentActivity() {
 
@@ -74,13 +78,25 @@ class MainActivity : ComponentActivity() {
             this, Manifest.permission.CAMERA
         ) == PackageManager.PERMISSION_GRANTED
 
+        // Only when the user opens the app from its icon, not when Android brings it back.
+        val shop = shop(application, BuildConfig.AD_UNIT)
+        shop.open(
+            this,
+            showAd = savedInstanceState == null && intent.hasCategory(Intent.CATEGORY_LAUNCHER)
+        )
+
         enableEdgeToEdge()
         setContent {
             PaperCriptTheme {
-                PaperCriptApp(
-                    hasCameraPermission = cameraGranted,
-                    onRequestCamera = { requestCamera.launch(Manifest.permission.CAMERA) }
-                )
+                val opening by shop.opening.collectAsStateWithLifecycle()
+                if (opening) {
+                    OpeningScreen()
+                } else {
+                    PaperCriptApp(
+                        hasCameraPermission = cameraGranted,
+                        onRequestCamera = { requestCamera.launch(Manifest.permission.CAMERA) }
+                    )
+                }
             }
         }
     }

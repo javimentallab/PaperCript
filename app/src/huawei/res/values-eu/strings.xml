@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ads_offer_title">Iragarkiak aplikazio honetan</string>
+    <string name="ads_offer_text">Aplikazio hau doakoa da, irekitzean iragarki bat erakusten duelako. Nahiago baduzu, ordainketa bakar batekin ken dezakezu.</string>
+    <string name="ads_offer_continue">Jarraitu iragarkiekin</string>
+    <string name="ads_consent_text">Aplikazio hau doakoa da, irekitzean iragarki bat erakusten duelako. Iragarkiak Huaweik eta zerrenda honetako enpresek jartzen dituzte, eta horretarako zure mugikorraren publizitate-identifikatzailea erabiltzen dute. Aukeratu zure interesak ere erabil ditzaketen iragarkiak hautatzeko. Erantzuna nahi duzunean alda dezakezu aplikazioan.</string>
+    <string name="ads_personalised">Iragarki pertsonalizatuak</string>
+    <string name="ads_not_personalised">Pertsonalizatu gabeko iragarkiak</string>
+</resources>

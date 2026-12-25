@@ -36,7 +36,7 @@ jobs:
           languages: ${{ matrix.language }}
           build-mode: ${{ matrix.build-mode }}
       - name: Build
-        run: bash ./gradlew assembleDebug --no-daemon
+        run: bash ./gradlew assembleLibreDebug --no-daemon
       - uses: github/codeql-action/analyze@9b3254085494b55a0f7c4c2b3d2d52cc712ce370 # v4
         with:
           category: /language:${{ matrix.language }}

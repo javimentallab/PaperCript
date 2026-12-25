@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ads_offer_title">Reklamy w tej aplikacji</string>
+    <string name="ads_offer_text">Ta aplikacja jest bezpłatna, ponieważ przy otwieraniu pokazuje reklamę. Jeśli wolisz, możesz ją usunąć, płacąc jednorazowo.</string>
+    <string name="ads_offer_continue">Kontynuuj z reklamami</string>
+    <string name="ads_consent_text">Ta aplikacja jest bezpłatna, ponieważ przy otwieraniu pokazuje reklamę. Reklamy dostarczają Huawei i firmy z poniższej listy, które używają do tego identyfikatora reklamowego Twojego telefonu. Wybierz, czy mogą też wykorzystywać Twoje zainteresowania do ich dobierania. Odpowiedź możesz zmienić w aplikacji w każdej chwili.</string>
+    <string name="ads_personalised">Reklamy spersonalizowane</string>
+    <string name="ads_not_personalised">Reklamy niespersonalizowane</string>
+</resources>

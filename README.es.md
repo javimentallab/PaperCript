@@ -32,6 +32,8 @@ almacenamiento.
 - **APK** de la [última versión](https://github.com/javimentallab/PaperCript/releases/latest).
 - **[F-Droid](https://f-droid.org/packages/com.javimetallab.papercript/)** tiene las versiones publicadas con licencia MIT. F-Droid solo admite
   software libre, así que no recibirá las siguientes.
+- **Google Play, Huawei AppGallery y ONE store** tienen una versión gratuita que muestra un anuncio al abrirla.
+  Un pago único de 0,99 € lo quita para siempre. Las versiones de GitHub y F-Droid no llevan anuncios ni compras.
 
 ---
 
@@ -119,11 +121,15 @@ cambia las cosas.
 
 **Lo que hace la app:**
 
-- **Sin permiso de red.** El APK solo declara `CAMERA`, e `INTERNET` se elimina expresamente con
+- **Sin permiso de red** en la versión de GitHub y F-Droid. El APK solo declara `CAMERA`, e `INTERNET` se elimina expresamente con
   `tools:node="remove"`. Sin él, el kernel no deja a la app abrir un socket: no es una promesa, es una
   incapacidad.
-- **Solo bibliotecas de código abierto.** Los QR se leen con [ZXing](https://github.com/zxing/zxing); no hay Google
-  Play Services ni otras bibliotecas propietarias.
+- **Solo bibliotecas de código abierto**, también en esa versión. Los QR se leen con
+  [ZXing](https://github.com/zxing/zxing); no hay Google Play Services ni otras bibliotecas propietarias.
+- **La versión de las tiendas es distinta.** Tiene acceso a la red, para el anuncio y para la compra que lo
+  quita, y lleva las bibliotecas propietarias de Google, Huawei u ONE store que se encargan de las dos cosas.
+  Estas guardan algunos datos en el móvil, como tu elección sobre los anuncios. Las contraseñas, la clave
+  maestra y las tarjetas nunca les llegan, y no sale ningún anuncio al autorrellenar.
 - `FLAG_SECURE`: sin capturas de pantalla, sin miniatura en recientes y sin grabación de pantalla.
 - El portapapeles se marca como sensible y se borra a los 45 s de copiar **o al volver a la app**, lo
   que ocurra con ella en primer plano. También hay un botón para borrarlo en el acto. *Copiar en
@@ -133,7 +139,7 @@ cambia las cosas.
   descifrada espera en memoria dos minutos y solo sale de la app cuando tocas su sugerencia.
   Android le enseña al servicio la estructura de la pantalla que se rellena; PaperCript solo busca
   en ella los campos de contraseña y no guarda nada.
-- Sin copias de seguridad (`allowBackup=false`). El único archivo que escribe la app es la imagen
+- Sin copias de seguridad (`allowBackup=false`). De tus datos, el único archivo que escribe la app es la imagen
   del QR que compartes, que lleva lo mismo que la tarjeta impresa: queda en la caché de la app, solo
   la puede leer la app con la que la compartes y se borra la próxima vez que compartes otra o abres
   la app.
@@ -188,13 +194,15 @@ espacio, que en idiomas sin separadores de palabras cae en mitad de una frase.
 ## Compilar
 
 ```
-./gradlew testDebugUnitTest assembleDebug
+./gradlew testLibreDebugUnitTest assembleLibreDebug
 ```
 
-El APK queda en `app/build/outputs/apk/debug/`. Para uso real, compila una release firmada con tu propio
+`libre` es la versión de GitHub, sin anuncios ni compras. `play`, `onestore` y `huawei` son las de las tiendas.
+
+El APK queda en `app/build/outputs/apk/libre/debug/`. Para uso real, compila una release firmada con tu propio
 almacén de claves.
 
-Requiere JDK 21 y Android SDK 36. Sin dependencias de red en tiempo de ejecución.
+Requiere JDK 21 y Android SDK 36. La versión `libre` no tiene dependencias de red en tiempo de ejecución.
 
 ## Contribuir
 

@@ -151,8 +151,13 @@ ONE store, ONEstore SDK End User License Agreement
 Huawei AppGallery, under Huawei's agreements for developers
 (https://developer.huawei.com/consumer/en/doc/start/agreement-0000001052728169)
 
-  Petal Ads (ads-lite, ads-consent), In-App Purchases (iap) and the HMS Core and
+  Petal Ads (ads-prime, ads-consent), In-App Purchases (iap) and the HMS Core and
   AppGallery Connect libraries they need
+
+Huawei AppGallery, Apache License 2.0
+
+  FlatBuffers (flatbuffers-java), Copyright Google Inc.
+  https://github.com/google/flatbuffers
 
 Google Play and ONE store, Apache License 2.0
 

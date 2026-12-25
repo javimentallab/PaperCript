@@ -1,10 +1,15 @@
 package com.javimetallab.shop
 
 import android.app.Application
+import android.content.Intent
 import android.content.pm.PackageManager
 import android.util.Base64
 import androidx.activity.ComponentActivity
 import androidx.activity.result.IntentSenderRequest
+import androidx.activity.result.ActivityResult
+import androidx.activity.result.ActivityResultLauncher
+import androidx.activity.result.contract.ActivityResultContract
+import androidx.activity.result.contract.ActivityResultContracts.StartActivityForResult
 import androidx.activity.result.contract.ActivityResultContracts.StartIntentSenderForResult
 import com.huawei.hms.iap.Iap
 import com.huawei.hms.iap.IapApiException
@@ -40,6 +45,10 @@ class HuaweiBilling(private val app: Application) : Billing {
         }
         client.obtainProductInfo(wanted).addOnSuccessListener { found ->
             state.update { it.copy(price = found.productInfoList?.firstOrNull()?.price) }
+        }.addOnFailureListener { error ->
+            // Huawei gives no price without an account. Its name in the place of the price
+            // says what comes first: the button opens the sign-in.
+            if (signedOut(error)) state.update { it.copy(price = ACCOUNT) }
         }
     }
 
@@ -79,24 +88,55 @@ class HuaweiBilling(private val app: Application) : Billing {
         client.createPurchaseIntent(wanted)
             .addOnSuccessListener { open(activity, it.status) }
             .addOnFailureListener { error ->
-                val status = (error as? IapApiException)?.status
                 // Without an account, Huawei's sign-in opens; afterwards the user taps again.
-                if (status?.statusCode == OrderStatusCode.ORDER_HWID_NOT_LOGIN) open(activity, status)
+                if (signedOut(error)) signIn(activity)
                 // Bought before, on another phone for instance: read it from the store.
                 else refresh()
             }
     }
 
-    /** Opens a window of the store and, whatever happens in it, asks for the purchases after. */
+    private fun signedOut(error: Exception) =
+        (error as? IapApiException)?.statusCode == OrderStatusCode.ORDER_HWID_NOT_LOGIN
+
+    /** This is the only question that Huawei answers with its sign-in window. */
+    private fun signIn(activity: ComponentActivity) {
+        client.isEnvReady.addOnFailureListener { error ->
+            (error as? IapApiException)?.status?.let { open(activity, it) }
+        }
+    }
+
+    /** The windows of the store come in one of two ways, depending on the phone's HMS Core. */
     private fun open(activity: ComponentActivity, status: Status) {
-        val window = status.resolution ?: return
-        if (activity.isDestroyed) return
-        activity.activityResultRegistry
-            .register("shop", activity, StartIntentSenderForResult()) { refresh() }
-            .launch(IntentSenderRequest.Builder(window.intentSender).build())
+        val window: Intent? = status.resolutionIntent
+        val pending = status.resolution
+        when {
+            activity.isDestroyed -> return
+            window != null -> launch(activity, StartActivityForResult(), window)
+            pending != null -> launch(
+                activity,
+                StartIntentSenderForResult(),
+                IntentSenderRequest.Builder(pending.intentSender).build()
+            )
+        }
+    }
+
+    /** Whatever happens in the window, asks for the purchases after. */
+    private fun <I> launch(
+        activity: ComponentActivity,
+        contract: ActivityResultContract<I, ActivityResult>,
+        window: I
+    ) {
+        // Without the activity as owner, which only admits this before it starts.
+        var launcher: ActivityResultLauncher<I>? = null
+        launcher = activity.activityResultRegistry.register("shop", contract) {
+            launcher?.unregister()
+            refresh()
+        }
+        launcher.launch(window)
     }
 
     private companion object {
         const val PAID = 0
+        const val ACCOUNT = "HUAWEI ID"
     }
 }

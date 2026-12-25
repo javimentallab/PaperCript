@@ -3,8 +3,9 @@ package com.javimetallab.shop
 import android.app.Application
 import com.javimetallab.papercript.R
 
-/** AppGallery: ads from Petal Ads, purchase through Huawei. */
+/** AppGallery: ads from Petal Ads, purchase through Huawei. Neither where there are no ads. */
 fun createShop(app: Application, adUnit: String): Shop {
+    if (withoutPetalAds(app)) return EmptyShop()
     val texts = ConsentTexts(
         title = R.string.ad_choices,
         offerTitle = R.string.ads_offer_title,

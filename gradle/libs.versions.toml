@@ -13,7 +13,7 @@ admob = "24.8.0"
 ump = "4.0.0"
 playBilling = "8.3.0"
 onestoreIap = "21.04.00"
-petalAds = "13.4.92.300"
+petalAds = "3.4.92.300"
 petalConsent = "3.4.92.300"
 huaweiIap = "6.16.6.306"
 
@@ -37,7 +37,7 @@ ump = { group = "com.google.android.ump", name = "user-messaging-platform", vers
 play-billing = { group = "com.android.billingclient", name = "billing", version.ref = "playBilling" }
 guava = { group = "com.google.guava", name = "guava", version = "31.1-android" }
 onestore-iap = { group = "com.onestorecorp.sdk", name = "sdk-iap", version.ref = "onestoreIap" }
-petal-ads = { group = "com.huawei.hms", name = "ads-lite", version.ref = "petalAds" }
+petal-ads = { group = "com.huawei.hms", name = "ads-prime", version.ref = "petalAds" }
 petal-consent = { group = "com.huawei.hms", name = "ads-consent", version.ref = "petalConsent" }
 huawei-iap = { group = "com.huawei.hms", name = "iap", version.ref = "huaweiIap" }
 

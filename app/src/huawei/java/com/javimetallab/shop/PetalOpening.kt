@@ -7,6 +7,11 @@ import android.text.SpannableStringBuilder
 import android.text.Spanned
 import android.text.method.LinkMovementMethod
 import android.text.style.URLSpan
+import android.view.ViewGroup.LayoutParams.MATCH_PARENT
+import android.view.ViewGroup.LayoutParams.WRAP_CONTENT
+import android.widget.Button
+import android.widget.LinearLayout
+import android.widget.ScrollView
 import android.widget.TextView
 import androidx.activity.ComponentActivity
 import androidx.lifecycle.Lifecycle
@@ -41,9 +46,9 @@ class ConsentTexts(
 )
 
 /**
- * Full-screen ads from Huawei's Petal Ads. The library is the light one, which leaves the
- * work to the HMS Core of the phone: the other asks for permission to install apps and to
- * see the installed ones. Without HMS Core there is simply no ad.
+ * Full-screen ads from Huawei's Petal Ads. The library is the complete one: the light one
+ * refuses to work on phones of other brands, which can have AppGallery too. The permissions
+ * it asks for, to install apps and to see the installed ones, are removed in the manifest.
  */
 class PetalOpening(
     private val app: Application,
@@ -165,18 +170,35 @@ class PetalOpening(
                 if (personalised) ConsentStatus.PERSONALIZED else ConsentStatus.NON_PERSONALIZED
             )
         }
-        val dialog = AlertDialog.Builder(activity)
-            .setTitle(texts.title)
-            .setMessage(text)
-            .setPositiveButton(texts.personalised) { _, _ -> choose(true) }
-            .setNegativeButton(texts.notPersonalised) { _, _ -> choose(false) }
-            .setCancelable(false)
-            .create()
+        val builder = AlertDialog.Builder(activity).setTitle(texts.title).setCancelable(false)
+        val dialog = builder.create()
+        dialog.setView(question(builder.context, text) { choose(it); dialog.dismiss() })
         // Also when the system takes it away, so that nobody is left waiting for the answer.
         dialog.setOnDismissListener { chosen(answer) }
         dialog.show()
-        dialog.findViewById<TextView>(android.R.id.message)?.movementMethod = LinkMovementMethod.getInstance()
     }
+
+    /**
+     * The text and, always in full view below it, the two answers. The dialog's own buttons
+     * will not do: with a list this long it cuts the second one off.
+     */
+    private fun question(context: Context, text: CharSequence, choose: (Boolean) -> Unit) =
+        LinearLayout(context).apply {
+            orientation = LinearLayout.VERTICAL
+            val side = (24 * resources.displayMetrics.density).toInt()
+            val message = TextView(context, null, 0, android.R.style.TextAppearance_DeviceDefault_Medium)
+            message.text = text
+            message.movementMethod = LinkMovementMethod.getInstance()
+            message.setPadding(side, side / 3, side, side / 3)
+            // With a weight it is the text that shrinks and scrolls, not the buttons.
+            addView(ScrollView(context).apply { addView(message) }, LinearLayout.LayoutParams(MATCH_PARENT, WRAP_CONTENT, 1f))
+            listOf(texts.personalised to true, texts.notPersonalised to false).forEach { (label, value) ->
+                val button = Button(context, null, android.R.attr.buttonBarButtonStyle)
+                button.setText(label)
+                button.setOnClickListener { choose(value) }
+                addView(button, LinearLayout.LayoutParams(MATCH_PARENT, WRAP_CONTENT))
+            }
+        }
 
     override fun showChoices(activity: ComponentActivity) {
         activity.lifecycleScope.launch {
@@ -193,6 +215,7 @@ class PetalOpening(
             initialised = true
             HwAds.init(app)
         }
+        forgetStoredAd()
         HwAds.setRequestOptions(
             HwAds.getRequestOptions().toBuilder()
                 .setNonPersonalizedAd(
@@ -214,12 +237,24 @@ class PetalOpening(
         return loaded.await()
     }
 
+    /**
+     * Makes the library ask for a new ad every time. Otherwise it shows the one it kept from the
+     * last opening, often without its picture, and then cannot fetch it: it checks the picture
+     * against a hash that it does not have, and the user is left with a black screen. The
+     * library turns this setting on again with each reply.
+     */
+    private fun forgetStoredAd() =
+        app.createDeviceProtectedStorageContext()
+            .getSharedPreferences("HiAd_sp_${app.packageName}", Context.MODE_PRIVATE)
+            .edit().putBoolean("insreCacheAdEnable", false).apply()
+
     private companion object {
         const val PERSONALISED = "personalised"
 
         /** Longest wait for each step, so that a bad network never keeps the user out. */
         const val CONSENT_MS = 3_000L
         const val PRICE_MS = 2_000L
-        const val AD_MS = 3_000L
+        /** More than the rest: the picture of the ad is downloaded within it. */
+        const val AD_MS = 5_000L
     }
 }

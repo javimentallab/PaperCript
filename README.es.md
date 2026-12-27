@@ -32,8 +32,9 @@ almacenamiento.
 - **APK** de la [última versión](https://github.com/javimentallab/PaperCript/releases/latest).
 - **[F-Droid](https://f-droid.org/packages/com.javimetallab.papercript/)** tiene las versiones publicadas con licencia MIT. F-Droid solo admite
   software libre, así que no recibirá las siguientes.
-- **Google Play, Huawei AppGallery y ONE store** tienen una versión gratuita que muestra un anuncio al abrirla.
-  Un pago único de 0,99 € lo quita para siempre. Las versiones de GitHub y F-Droid no llevan anuncios ni compras.
+- **Google Play** tiene una versión gratuita que muestra un anuncio al abrirla. Un pago único de 0,99 €
+  lo quita para siempre. En Huawei AppGallery y ONE store, próximamente.
+  Las versiones de GitHub y F-Droid no llevan anuncios ni compras.
 
 ---
 

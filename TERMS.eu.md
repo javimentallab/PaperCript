@@ -1,6 +1,6 @@
 # Erabilera-baldintza orokorrak — PaperCript (Google Play, Huawei AppGallery eta ONE store plataformetan banatutako bertsioa)
 
-*Azken eguneratzea: 2026ko abenduaren 25a*
+*Azken eguneratzea: 2026ko abenduaren 27a*
 
 *[English](TERMS.md) · [Español](TERMS.es.md) · [Deutsch](TERMS.de.md) · [Français](TERMS.fr.md) · [Italiano](TERMS.it.md) · [Nederlands](TERMS.nl.md) · [Polski](TERMS.pl.md) · [Português](TERMS.pt.md) · [Русский](TERMS.ru.md) · [Українська](TERMS.uk.md) · [简体中文](TERMS.zh-CN.md) · [日本語](TERMS.ja.md) · [한국어](TERMS.ko.md) · [ไทย](TERMS.th.md) · [हिन्दी](TERMS.hi.md) · [Català](TERMS.ca.md) · [Galego](TERMS.gl.md) · [Euskara](TERMS.eu.md)*
 

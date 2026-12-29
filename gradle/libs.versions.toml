@@ -35,7 +35,7 @@ admob = { group = "com.google.android.gms", name = "play-services-ads", version.
 androidx-fragment = { group = "androidx.fragment", name = "fragment", version = "1.8.5" }
 ump = { group = "com.google.android.ump", name = "user-messaging-platform", version.ref = "ump" }
 play-billing = { group = "com.android.billingclient", name = "billing", version.ref = "playBilling" }
-guava = { group = "com.google.guava", name = "guava", version = "31.1-android" }
+guava = { group = "com.google.guava", name = "guava", version = "33.7.2-android" }
 onestore-iap = { group = "com.onestorecorp.sdk", name = "sdk-iap", version.ref = "onestoreIap" }
 petal-ads = { group = "com.huawei.hms", name = "ads-prime", version.ref = "petalAds" }
 petal-consent = { group = "com.huawei.hms", name = "ads-consent", version.ref = "petalConsent" }

@@ -15,8 +15,8 @@ android {
         applicationId = "com.javimetallab.papercript"
         minSdk = 26
         targetSdk = 36
-        versionCode = 16
-        versionName = "1.6.0"
+        versionCode = 17
+        versionName = "1.6.1"
     }
 
     // The release key lives outside the repo; keystore.properties (gitignored)
@@ -182,6 +182,9 @@ dependencies {
         "playImplementation"(libs.androidx.fragment)
         "onestoreImplementation"(libs.androidx.fragment)
         "huaweiImplementation"(libs.androidx.fragment)
+        // AdMob asks for Guava 31.1, with known vulnerabilities; this version wins over it.
+        "playImplementation"(libs.guava)
+        "onestoreImplementation"(libs.guava)
     }
     "playImplementation"(libs.admob)
     "playImplementation"(libs.ump)

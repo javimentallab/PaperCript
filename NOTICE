@@ -69,6 +69,9 @@ Apache License 2.0 (https://www.apache.org/licenses/LICENSE-2.0)
   Guava ListenableFuture, Copyright The Guava Authors
   https://github.com/google/guava
 
+  JSpecify, Copyright The JSpecify Authors
+  https://github.com/jspecify/jspecify
+
   AutoValue Annotations, Copyright Google LLC
   https://github.com/google/auto
 

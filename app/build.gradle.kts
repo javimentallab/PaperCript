@@ -123,6 +123,7 @@ val adIds = rootProject.file("ads.properties")
 val testAdIds = Properties().apply {
     setProperty("admobAppId", "ca-app-pub-3940256099942544~3347511713")
     setProperty("admobAdUnit", "ca-app-pub-3940256099942544/9257395921")
+    setProperty("onestoreAdUnit", "ca-app-pub-3940256099942544/9257395921")
     setProperty("huaweiAppId", "0")
     setProperty("huaweiAdUnit", "teste9ih9j0rc3")
     setProperty("huaweiIapKey", "")
@@ -130,6 +131,8 @@ val testAdIds = Properties().apply {
 fun idsOf(flavor: String?) = when (flavor) {
     "libre" -> emptyList()
     "huawei" -> listOf("huaweiAppId", "huaweiAdUnit", "huaweiIapKey")
+    // Same AdMob app as Google Play, but its own ad unit, so the earnings of each store can be told apart.
+    "onestore" -> listOf("admobAppId", "onestoreAdUnit")
     else -> listOf("admobAppId", "admobAdUnit")
 }
 
